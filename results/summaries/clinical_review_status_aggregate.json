@@ -1,0 +1,29 @@
+{
+  "source_workbook": "outputs/train_pilot_2026-11-22/AISG_Train_Pilot_Review_2026-11-22.xlsx",
+  "range": "평가표!L8:O67",
+  "corroborating_log": "outputs/train_pilot_2026-11-22/authoring/human_review_events.jsonl",
+  "rows": 60,
+  "human_confirmation": {
+    "confirmed": 14,
+    "pending": 46
+  },
+  "human_decision": {
+    "source_evidence_confirmed": 6,
+    "source_evidence_unconfirmed": 2,
+    "omission_candidate": 2,
+    "explicit_discrepancy_candidate": 1,
+    "judgment_pending": 1,
+    "technical_issue": 1,
+    "excluded": 1,
+    "unjudged": 46
+  },
+  "severity": {
+    "unscored": 59,
+    "not_applicable": 1
+  },
+  "expert_review": {
+    "pending": 59,
+    "not_applicable": 1
+  },
+  "caveat": "Nonexpert source review of one Train encounter; not 14 clinically confirmed errors or 14 notes. Source text and human identities excluded. Validation pilot forms remain blank."
+}

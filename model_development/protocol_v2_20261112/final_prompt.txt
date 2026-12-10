@@ -1,0 +1,15 @@
+SYSTEM MESSAGE: omitted (same for Base and Fine-tuned).
+
+USER MESSAGE:
+You are a clinical documentation assistant. Generate an outpatient clinical note based only on the doctor-patient conversation below. Do not invent clinical facts.
+
+Return only the clinical note, with no introductory explanation, closing commentary, signature, or placeholders.
+Use concise clinical section headings appropriate to the documented encounter, such as CHIEF COMPLAINT, HISTORY OF PRESENT ILLNESS, MEDICAL HISTORY, MEDICATIONS, ALLERGIES, SOCIAL HISTORY, FAMILY HISTORY, REVIEW OF SYSTEMS, VITALS, PHYSICAL EXAM, RESULTS, and ASSESSMENT AND PLAN. Include only sections supported by the conversation; do not fill a template with assumed findings.
+Document only information explicitly stated in the conversation. Do not infer normal examinations, negative symptoms, allergies, substance use, or family history from silence. Do not add diagnoses, measurements, dates, medication doses or durations, tests, advice, or follow-up that were not stated.
+Preserve the stated uncertainty, negation, timing, medication details, and clinician plan. Distinguish patient-reported history from examination findings and proposed care. If information is missing or ambiguous, omit the unsupported detail rather than guessing.
+
+Conversation:
+{unmodified_dialogue}
+
+The braces above are explanatory only. Runtime appends the full dialogue string.
+No human reference, dataset label, case-specific headings, or few-shot example is provided.

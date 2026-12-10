@@ -1,0 +1,21 @@
+comparison,feature,mean_ref,mean_cmp,SMD,KS_stat,KS_p
+Validation vs Train,Dialogue length (words),1301.2239,1221.45,-0.2202,0.1485,0.8272
+Validation vs Train,Note length (words),420.8358,430.85,0.0682,0.1761,0.6539
+Validation vs Train,Dialogue turns,55.7463,50.65,-0.2299,0.1716,0.6836
+Validation vs Train,Doctor share of turns,0.5163,0.5441,0.3512,0.1485,0.8272
+Validation vs Train,Note/dialogue word ratio,0.3317,0.3492,0.2042,0.2321,0.32
+Validation vs Train,Note sections (n),7.9701,8.45,0.2143,0.2022,0.4836
+Validation vs Train,Patient age (years),51.2037,49.4271,-0.1133,0.1481,0.908
+Validation vs Train,Secondary complaints (n),1.1791,1.3,0.1102,0.0918,0.997
+Validation vs Train,Total tokens (est.),2189.0,2129.8036,-0.1011,0.0955,0.9954
+Validation vs Train,Dialogue-style mix (chi-square),,,,0.1849,0.9117
+Test1 vs Train,Dialogue length (words),1301.2239,1231.425,-0.1692,0.1925,0.2656
+Test1 vs Train,Note length (words),420.8358,415.3,-0.0403,0.1168,0.8345
+Test1 vs Train,Dialogue turns,55.7463,50.8,-0.2293,0.197,0.2441
+Test1 vs Train,Doctor share of turns,0.5163,0.5249,0.1516,0.0944,0.9566
+Test1 vs Train,Note/dialogue word ratio,0.3317,0.3479,0.1702,0.2108,0.1844
+Test1 vs Train,Note sections (n),7.9701,7.825,-0.0679,0.1228,0.7876
+Test1 vs Train,Patient age (years),51.2037,47.05,-0.2567,0.2111,0.2539
+Test1 vs Train,Secondary complaints (n),1.1791,1.125,-0.0491,0.0541,1.0
+Test1 vs Train,Total tokens (est.),2189.0,2101.9064,-0.1414,0.1575,0.5006
+Test1 vs Train,Dialogue-style mix (chi-square),,,,0.3046,0.8588

@@ -1,0 +1,9 @@
+{
+  "arm": "Base",
+  "step": 0,
+  "loss": 1.9412176609039307,
+  "examples": 20,
+  "supervised_tokens": 12419,
+  "adapter_path": null,
+  "adapter_sha256": null
+}

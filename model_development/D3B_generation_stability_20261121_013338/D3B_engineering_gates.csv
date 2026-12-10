@@ -1,0 +1,6 @@
+model,all23_nonempty_EOS,all23_no_unexpected_tags,valid20_rep4_median_le_E1,valid20_rep4_median,preserved_E1_valid20_threshold,all_three_original_gates_passed,short_output_guard_passed,technical_readiness_passed,nonEOS_ids,tag_case_ids,shortcut_failure_ids
+Base,True,True,True,0.03181494372188637,0.14954229797979796,True,True,True,[],[],[]
+E1-134,False,False,True,0.14954229797979796,0.14954229797979796,False,True,False,"[""D2N071"",""D2N075"",""D2N084""]","[""D2N004"",""D2N021"",""D2N063"",""D2N068"",""D2N069"",""D2N070"",""D2N071"",""D2N072"",""D2N073"",""D2N074"",""D2N075"",""D2N076"",""D2N077"",""D2N078"",""D2N079"",""D2N080"",""D2N081"",""D2N082"",""D2N083"",""D2N084"",""D2N085"",""D2N086"",""D2N087""]",[]
+E2-67,False,True,False,0.9020278524309797,0.14954229797979796,False,True,False,"[""D2N004"",""D2N021"",""D2N063"",""D2N069"",""D2N071"",""D2N072"",""D2N074"",""D2N075"",""D2N077"",""D2N079"",""D2N080"",""D2N081"",""D2N082"",""D2N085"",""D2N086""]",[],[]
+E2-134,False,True,False,0.1858410178592273,0.14954229797979796,False,True,False,"[""D2N021"",""D2N073"",""D2N075"",""D2N077"",""D2N080"",""D2N086""]",[],[]
+E2-201,False,True,True,0.07848363884657805,0.14954229797979796,False,True,False,"[""D2N021"",""D2N082"",""D2N086""]",[],[]

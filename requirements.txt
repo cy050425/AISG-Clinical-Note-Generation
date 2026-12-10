@@ -1,0 +1,18 @@
+# Recorded research runtime: Python 3.13.5, Apple Silicon/macOS.
+mlx==0.32.4
+mlx-lm==0.32.2
+transformers==5.22.2
+tokenizers==0.23.3
+numpy==2.1.3
+safetensors==0.8.0
+# Supporting packages: versions observed in the same local environment at publication.
+# Their exact historical versions were not pinned by every run manifest.
+pandas==2.2.3
+scipy==1.15.3
+matplotlib==3.10.0
+seaborn==0.13.2
+PyYAML==6.0.2
+psutil==5.9.0
+nbformat==5.10.4
+ipython==8.30.0
+pyarrow==26.0.1

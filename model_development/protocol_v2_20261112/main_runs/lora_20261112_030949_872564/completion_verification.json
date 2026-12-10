@@ -1,0 +1,45 @@
+{
+  "timestamp": "2026-11-12T04:18:16.252575-05:00",
+  "event": "training_completion_verified",
+  "run": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564",
+  "iterations": 201,
+  "all_losses_finite": true,
+  "epoch_means": [
+    1.175940172885781,
+    0.8151845184724722,
+    0.6389553836032525
+  ],
+  "online_validation": [
+    {
+      "updates": 0,
+      "loss": 2.0270886421203613
+    },
+    {
+      "updates": 66,
+      "loss": 0.9977952241897583
+    },
+    {
+      "updates": 133,
+      "loss": 0.9473677277565002
+    },
+    {
+      "updates": 200,
+      "loss": 0.9700459837913513
+    }
+  ],
+  "checkpoints": {
+    "67": {
+      "path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/adapters/0000067_adapters.safetensors",
+      "sha256": "f5bb9eeb84d35b4532cf374ecc43f2a1133d2e98c914d24d853d9eb5d6307ac1"
+    },
+    "134": {
+      "path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/adapters/0000134_adapters.safetensors",
+      "sha256": "1df2afa476d57ec7a5ea10605fcc63a5cdfdaa4b054be4717371f4f78442fb10"
+    },
+    "201": {
+      "path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/adapters/0000201_adapters.safetensors",
+      "sha256": "202c2d32c99669da2ae4e355bb3ecd806ad0fee011880cb348c020683ecc8216"
+    }
+  },
+  "test1_accessed": false
+}

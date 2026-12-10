@@ -1,0 +1,45 @@
+{
+  "selected": {
+    "arm": "E3",
+    "step": 201,
+    "loss": 0.957197904586792,
+    "examples": 20,
+    "supervised_tokens": 12419,
+    "adapter_path": "./model_development/E3_LR_20261208/evaluation/step_0000201",
+    "adapter_sha256": "a9c741facfa8638c09eb8fdbd0352d989d86ebd2131802bd0c555359e540e06c"
+  },
+  "selected_adapter_path": "./model_development/E3_LR_20261208/evaluation/selected_adapter",
+  "rule": "minimum full Validation loss; earliest step within absolute 0.0001 of minimum",
+  "scores": [
+    {
+      "arm": "E3",
+      "step": 67,
+      "loss": 1.0422883033752441,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E3_LR_20261208/evaluation/step_0000067",
+      "adapter_sha256": "4345f85c2892686751830b32efd7cd94c6550795753b998321df1395127bc89a"
+    },
+    {
+      "arm": "E3",
+      "step": 134,
+      "loss": 0.9731377959251404,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E3_LR_20261208/evaluation/step_0000134",
+      "adapter_sha256": "3fa9b462d542f78db5045cb987461ef225de152b9bea154af96372f67ac6e85e"
+    },
+    {
+      "arm": "E3",
+      "step": 201,
+      "loss": 0.957197904586792,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E3_LR_20261208/evaluation/step_0000201",
+      "adapter_sha256": "a9c741facfa8638c09eb8fdbd0352d989d86ebd2131802bd0c555359e540e06c"
+    }
+  ],
+  "selection_data_status": "previously exposed Validation20",
+  "test1_used": false,
+  "primary_generation_step": 134
+}

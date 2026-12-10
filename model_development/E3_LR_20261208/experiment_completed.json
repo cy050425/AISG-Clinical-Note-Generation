@@ -1,0 +1,67 @@
+{
+  "experiment": "E3_LR_20261208",
+  "status": "completed",
+  "completed_at": "2026-12-08T06:53:12.440118-05:00",
+  "main_training_runs": 1,
+  "main_training_updates": 201,
+  "disposable_preflight_updates": 2,
+  "selected_by_validation_loss": 201,
+  "generation_attempts": 46,
+  "generated_tokens_including_terminal_EOS": 93930,
+  "generation_retries": 0,
+  "baseline_E2_134_attempts_reused": 23,
+  "additional_historical_context_attempts_reused": 46,
+  "test1_accessed": false,
+  "new_independent_test_set": false,
+  "new_human_evaluation_performed": false,
+  "existing_research_files_modified": false,
+  "technical_readiness": {
+    "E3_134": false,
+    "E3_201": false
+  },
+  "historical_primary_and_E2_selection_changed": false,
+  "recommendation_ko": "E3를 최종 모델로 교체하는 것은 권하지 않습니다. 동일134회 주 비교에서 종료율과 반복률이 악화됐고, loss로 선택한 E3-201도 전체23건 정상종료 기준을 충족하지 못했습니다. 이 단일seed 실험을 결과에 포함해 연구를 정리하고, 추가 학습·sweep은 자동 진행하지 않습니다.",
+  "interpretation_ko": "E3-201의 Validation rep4 중앙값 감소와 사례별 차이 중앙값은 구분합니다. E3-201 대 E2-134 비교는 학습횟수도 다릅니다. Base/E2-201 자료는 E3-134 결과 확인 후 추가한 사후 기술적 참고 분석입니다. 임상 성능이나 E3 Human Evaluation을 주장하지 않습니다.",
+  "artifacts": {
+    "analysis/E3_Results_KO.txt": {
+      "path": "./model_development/E3_LR_20261208/analysis/E3_Results_KO.txt",
+      "sha256": "5ce62a977d75c44e7e029322fd0eec17575a50413e8d6a1d14a4fd380c831ae7"
+    },
+    "analysis/paired_metrics.csv": {
+      "path": "./model_development/E3_LR_20261208/analysis/paired_metrics.csv",
+      "sha256": "4683fa03e38bb73aaf1c07c7a11c8e0c875b5cb7b64f7e77458759a1fee632de"
+    },
+    "analysis/summary.json": {
+      "path": "./model_development/E3_LR_20261208/analysis/summary.json",
+      "sha256": "3c74ee1b888b471aa500d2525469d098e6c7d6faf8dcb13f0f8a4ad58b4a97d8"
+    },
+    "evaluation/selection.json": {
+      "path": "./model_development/E3_LR_20261208/evaluation/selection.json",
+      "sha256": "2ebc81de76853deabf18791af7324c5a36c22a3c906984cfb47672e78db2840c"
+    },
+    "evaluation/selected_adapter/adapters.safetensors": {
+      "path": "./model_development/E3_LR_20261208/evaluation/selected_adapter/adapters.safetensors",
+      "sha256": "a9c741facfa8638c09eb8fdbd0352d989d86ebd2131802bd0c555359e540e06c"
+    },
+    "evaluation/selected_adapter/adapter_config.json": {
+      "path": "./model_development/E3_LR_20261208/evaluation/selected_adapter/adapter_config.json",
+      "sha256": "65c8204d9546b3d7f09feb4c4a4d48909f38fb37946639bfe9165656033d8960"
+    },
+    "independent_final_results_audit.json": {
+      "path": "./model_development/E3_LR_20261208/independent_final_results_audit.json",
+      "sha256": "4abb069b6e78092839872eceead986f57b66f8af08f6c1634ca88df369906ebc"
+    },
+    "independent_training_audit.json": {
+      "path": "./model_development/E3_LR_20261208/independent_training_audit.json",
+      "sha256": "df02ea927a58750ac9fa87fc51495c536abfb4b7fd9d2d34ff6e27c2dd702f95"
+    },
+    "historical_context_review.json": {
+      "path": "./model_development/E3_LR_20261208/historical_context_review.json",
+      "sha256": "afdc14453101e94f7d0900bf3d702758893e267a58a2cb04fdbcdc340406ea27"
+    },
+    "plan.json": {
+      "path": "./model_development/E3_LR_20261208/plan.json",
+      "sha256": "15fdc8981f6d6cad7e2fadaa62062b24e08b62cae66fea5bdfcff871cb56eb53"
+    }
+  }
+}

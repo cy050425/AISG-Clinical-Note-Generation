@@ -1,0 +1,15 @@
+{
+  "verified_at": "2026-11-12T13:01:18.383105-05:00",
+  "protected_file_count": 109,
+  "all_protected_hashes_match": true,
+  "existing_development_log_prefix_unchanged": true,
+  "mask_errors_after": 0,
+  "training_iterations": 201,
+  "all_saved_checkpoint_weights_finite": true,
+  "initial_generation_attempts": 12,
+  "all_generation_hashes_match": true,
+  "runtime_error_files": [],
+  "E0_checkpoint_reselected": false,
+  "v2_protocol_changed": false,
+  "test1_accessed": false
+}

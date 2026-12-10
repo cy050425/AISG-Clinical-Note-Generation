@@ -1,0 +1,54 @@
+{
+  "completed_at": "2026-11-15T18:08:33.601394-05:00",
+  "passed": true,
+  "training_updates": 0,
+  "generated_notes": 0,
+  "synthetic_optimizer_test_updates_per_arm": 2,
+  "all87_mask_template_passed": true,
+  "synthetic_gradient_cases": 4,
+  "candidate_validation_tokens": 12419,
+  "real_model_backward": {
+    "train_row_zero_based": 4,
+    "encounter_id": "D2N005",
+    "selection": "shortest Train sequence by candidate template, tie by row index",
+    "sequence_tokens": 1215,
+    "supervised_tokens": 205,
+    "loss": 2.682649612426758,
+    "gradient_norm": 26.63858985900879,
+    "gradient_tensors": 224,
+    "all_gradients_finite": true,
+    "adapter_parameters_unchanged": true,
+    "optimizer_updates": 0,
+    "generated_notes": 0,
+    "peak_memory_GB": 3.998746218,
+    "load_and_backward_seconds": 18.348865250009112
+  },
+  "E1_adapter_reload_tensors_verified": 224,
+  "code_hashes": {
+    "generate_e2.py": "2ca6e89a7febc9e33d149fad71dda0ff734a8be218286b379926aeecf50f3bea",
+    "plan.json": "f54f9c7e3b4412729c38cb957792d33cbac6c61a7953cb213b82d052fe3be249",
+    "case_manifest.json": "b322467ec9cf05e42366bf6f9af665767d4e9a43774b8e43449156b5b29a9f1d",
+    "evaluate_e2.py": "8e7a5a629dad84b241259645e05a4d0ee8e560c3642c3c642bbbb19664a6c318",
+    "effective_config.json": "d9fafc5dbe542c798c1a23f6af602998cddd0b432d6099f0e419fd21d507c440",
+    "preflight_e2.py": "b1bb3afdd79ee57d7373bb7abcbbd42686b90a88495c358da5e99c4cd5d31917",
+    "common_e2.py": "9ce5a2fa3a60d735d65fa6204c8326f3a82d56d8713b9530cf4ae24cc7ff942d",
+    "corrected_loss.py": "899dbea26fb0da5f1fbcda54d1602ef3d0b4c385bcb9fcde3761f299a3aeafd7",
+    "train_e2.py": "050a746e1b72af3d20b4aed8edd324a7b33e16d16e04f2e638b822e166fa2b84"
+  },
+  "preservation": {
+    "protected_files": 164,
+    "unchanged": true,
+    "versions": {
+      "mlx": "0.32.4",
+      "mlx-lm": "0.32.2",
+      "transformers": "5.22.2",
+      "tokenizers": "0.23.3",
+      "numpy": "2.1.3",
+      "safetensors": "0.8.0"
+    }
+  },
+  "Test1_used": false,
+  "blocked_Test1_accesses": [],
+  "actual_main_training_path_not_executed": true,
+  "remaining_runtime_validation": "Full training, checkpoint saving and post-training generation require separate execution after review."
+}

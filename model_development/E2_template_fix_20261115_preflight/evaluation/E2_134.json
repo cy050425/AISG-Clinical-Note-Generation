@@ -1,0 +1,9 @@
+{
+  "arm": "E2",
+  "step": 134,
+  "loss": 0.9393300414085388,
+  "examples": 20,
+  "supervised_tokens": 12419,
+  "adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/step_0000134",
+  "adapter_sha256": "15eeac48b6f922c762e4a7bd3f8e2b31c4377bbae0000940ffff7875642c700c"
+}

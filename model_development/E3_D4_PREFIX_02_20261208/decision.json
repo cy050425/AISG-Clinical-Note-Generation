@@ -1,0 +1,37 @@
+{
+  "experiment_id": "E3-D4-PREFIX-02",
+  "operational_result": "completed_and_audited",
+  "scientific_classification": "C",
+  "A_conditions": {
+    "E2_reference_EOS_5_of_5": false,
+    "E3_reference_nonEOS_at_least3": false,
+    "mean_delta_EOS_NLL_at_least_0_5": false,
+    "other7_new_EOS_loss_at_most1": true
+  },
+  "B_conditions": {
+    "E3_reference_EOS_5_of_5": false,
+    "E2_matches_at_least4_of5_in_at_least4_cases": true
+  },
+  "observations": {
+    "new5_E2_reference_EOS": 4,
+    "new5_E3_reference_EOS": 4,
+    "new5_mean_delta_EOS_NLL": -0.1978194933748057,
+    "other7_new_EOS_loss": 0,
+    "new5_E2_on_E3cycle_matches": {
+      "D2N004": 3,
+      "D2N063": 5,
+      "D2N071": 5,
+      "D2N077": 5,
+      "D2N080": 5
+    }
+  },
+  "recommended_next_action": "Close current mechanism investigation and document negative/mixed E3 results; maintain E3 nonadoption and historical checkpoint/PAP choices. No further probes, sweeps, training or generation in this scope.",
+  "not_claimed": [
+    "EOS supervision is causal",
+    "Path hypothesis fully confirmed",
+    "Free generation escape proven",
+    "Generalization or clinical performance improved"
+  ],
+  "new_model_calls_for_analysis": 0,
+  "criteria_changed_after_results": false
+}

@@ -1,0 +1,111 @@
+{
+  "experiment_id": "E1_padding_mask_fix",
+  "created_at": "2026-11-12T12:12:25.811247-05:00",
+  "intervention": "steps <= length becomes steps < length only",
+  "training_config": {
+    "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/adapters",
+    "batch_size": 1,
+    "clear_cache_threshold": 0,
+    "config": "./model_development/E1_padding_mask_fix_20261112_121033_287574/effective_config.json",
+    "data": "./model_development/protocol_v2_20261112/finetune_data",
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 201,
+    "learning_rate": 1e-05,
+    "lora_parameters": {
+      "rank": 8,
+      "dropout": 0.0,
+      "scale": 20.0
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 6144,
+    "model": "artifacts/models/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "num_layers": 16,
+    "optimizer": "adam",
+    "optimizer_config": {
+      "adam": {},
+      "adamw": {},
+      "muon": {},
+      "sgd": {},
+      "adafactor": {}
+    },
+    "project_name": null,
+    "report_to": null,
+    "resume_adapter_file": null,
+    "save_every": 67,
+    "seed": 0,
+    "steps_per_eval": 67,
+    "steps_per_report": 1,
+    "test": false,
+    "test_batches": 500,
+    "train": true,
+    "trust_remote_code": false,
+    "val_batches": -1
+  },
+  "loss_source_sha256": "899dbea26fb0da5f1fbcda54d1602ef3d0b4c385bcb9fcde3761f299a3aeafd7",
+  "protocol_sha256": "3f62548216328830240be125d660815d94a475630b4379f91b82cb31f230d815",
+  "chat_template_unchanged": true,
+  "cache_itemlen_unchanged": true,
+  "checkpoints": [
+    67,
+    134,
+    201
+  ],
+  "evaluation": {
+    "loss": "corrected_loss for Base, fixed E0-134 and all E1 checkpoints",
+    "validation_cases": 20,
+    "val_batches": -1,
+    "batch_size": 1,
+    "max_seq_length": 6144,
+    "selection": "E1 minimum corrected full Validation loss; earliest within0.0001",
+    "E0_reselection": false
+  },
+  "stability_selection": "For each split train/valid and each dataset group, greatest prompt token count, ties encounter_id. Fixed before outputs.",
+  "stability_cases": [
+    {
+      "split": "train",
+      "encounter_id": "D2N063",
+      "dataset": "aci",
+      "input_tokens": 2235
+    },
+    {
+      "split": "train",
+      "encounter_id": "D2N004",
+      "dataset": "virtassist",
+      "input_tokens": 2150
+    },
+    {
+      "split": "train",
+      "encounter_id": "D2N021",
+      "dataset": "virtscribe",
+      "input_tokens": 3816
+    },
+    {
+      "split": "valid",
+      "encounter_id": "D2N087",
+      "dataset": "aci",
+      "input_tokens": 2422
+    },
+    {
+      "split": "valid",
+      "encounter_id": "D2N070",
+      "dataset": "virtassist",
+      "input_tokens": 2226
+    },
+    {
+      "split": "valid",
+      "encounter_id": "D2N074",
+      "dataset": "virtscribe",
+      "input_tokens": 1952
+    }
+  ],
+  "stability_arms": [
+    "E0_fixed134",
+    "E1_selected"
+  ],
+  "stability_protocol": "byte-identical v2; if either length, preserve and retry BOTH E0/E1 at8192; halt if still incomplete; record partial outcomes, no configuration changes",
+  "base_stability_generation": false,
+  "test1_accessed": false
+}

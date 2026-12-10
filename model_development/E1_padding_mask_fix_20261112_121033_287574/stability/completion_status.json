@@ -1,0 +1,23 @@
+{
+  "completed_at": "2026-11-12T12:59:37.518539-05:00",
+  "initial_attempts": 12,
+  "total_attempts": 14,
+  "retry_encounters_required": [
+    "D2N063",
+    "D2N070",
+    "D2N074"
+  ],
+  "halted_after_8192_incomplete": true,
+  "unattempted_retries": [
+    "D2N070",
+    "D2N074"
+  ],
+  "initial_EOS_counts": {
+    "E0": 3,
+    "E1": 6
+  },
+  "case_count_per_arm": 6,
+  "protocol_changed": false,
+  "test1_accessed": false,
+  "clinical_evaluation": false
+}

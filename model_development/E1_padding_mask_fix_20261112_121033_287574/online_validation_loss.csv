@@ -1,0 +1,5 @@
+timestamp,kind,completed_updates,loss_definition,iteration,val_loss,val_time
+2026-11-12T12:15:42.073194-05:00,validation_online,0,E1_corrected_exclusive_upper_bound,0,2.0030150413513184,66.87390558300103
+2026-11-12T12:24:50.483538-05:00,validation_online,66,E1_corrected_exclusive_upper_bound,66,0.9990593791007996,66.49597037499916
+2026-11-12T12:33:55.708346-05:00,validation_online,133,E1_corrected_exclusive_upper_bound,133,0.9482595920562744,66.30179283399957
+2026-11-12T12:43:03.122747-05:00,validation_online,200,E1_corrected_exclusive_upper_bound,200,0.9729450941085815,66.35965766699883

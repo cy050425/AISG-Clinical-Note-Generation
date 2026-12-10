@@ -1,0 +1,117 @@
+{
+  "source": "model_development/Model_Development_Log.jsonl",
+  "evidence_level": "historical recorded user reports plus preserved adapter audits; original stdout absent, not rerun during this audit",
+  "events": [
+    {
+      "timestamp": "2026-11-12T02:04:58.978947-05:00",
+      "event": "historical_experiment_1",
+      "evidence": "user handoff + saved adapter_config.json + current adapter audit",
+      "loss_evidence": "user reported, original stdout log not present in inspected experiment folders",
+      "reported_train_loss": "NaN",
+      "reported_validation_loss": "NaN",
+      "config": {
+        "adapter_path": "adapters/smoke-test",
+        "batch_size": 1,
+        "clear_cache_threshold": 0,
+        "config": null,
+        "data": "finetune_data",
+        "fine_tune_type": "lora",
+        "grad_accumulation_steps": 1,
+        "grad_checkpoint": false,
+        "iters": 10,
+        "learning_rate": 1e-05,
+        "lora_parameters": {
+          "rank": 8,
+          "dropout": 0.0,
+          "scale": 20.0
+        },
+        "lr_schedule": null,
+        "mask_prompt": true,
+        "max_seq_length": 2048,
+        "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+        "num_layers": 16,
+        "optimizer": "adam",
+        "optimizer_config": {
+          "adam": {},
+          "adamw": {},
+          "muon": {},
+          "sgd": {},
+          "adafactor": {}
+        },
+        "project_name": null,
+        "report_to": null,
+        "resume_adapter_file": null,
+        "save_every": 100,
+        "seed": 0,
+        "steps_per_eval": 200,
+        "steps_per_report": 10,
+        "test": false,
+        "test_batches": 500,
+        "train": true,
+        "trust_remote_code": false,
+        "val_batches": 25
+      },
+      "audit_nonfinite_tensors": 224,
+      "decision": "retain unchanged for provenance; do not resume"
+    },
+    {
+      "timestamp": "2026-11-12T02:04:58.978947-05:00",
+      "event": "historical_experiment_2",
+      "evidence": "user handoff + saved adapter_config.json + current adapter audit",
+      "loss_evidence": "user reported; not independently reproduced",
+      "reported_train_losses": [
+        2.023,
+        2.349,
+        2.02
+      ],
+      "reported_validation_losses": [
+        2.248,
+        1.733
+      ],
+      "config": {
+        "adapter_path": "adapters/smoke-test-6144",
+        "batch_size": 1,
+        "clear_cache_threshold": 0,
+        "config": null,
+        "data": "finetune_data",
+        "fine_tune_type": "lora",
+        "grad_accumulation_steps": 1,
+        "grad_checkpoint": true,
+        "iters": 3,
+        "learning_rate": 1e-05,
+        "lora_parameters": {
+          "rank": 8,
+          "dropout": 0.0,
+          "scale": 20.0
+        },
+        "lr_schedule": null,
+        "mask_prompt": true,
+        "max_seq_length": 6144,
+        "model": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+        "num_layers": 16,
+        "optimizer": "adam",
+        "optimizer_config": {
+          "adam": {},
+          "adamw": {},
+          "muon": {},
+          "sgd": {},
+          "adafactor": {}
+        },
+        "project_name": null,
+        "report_to": null,
+        "resume_adapter_file": null,
+        "save_every": 100,
+        "seed": 0,
+        "steps_per_eval": 3,
+        "steps_per_report": 1,
+        "test": false,
+        "test_batches": 500,
+        "train": true,
+        "trust_remote_code": false,
+        "val_batches": 5
+      },
+      "audit_nonfinite_tensors": 0,
+      "decision": "successful smoke test; not a selected final model"
+    }
+  ]
+}

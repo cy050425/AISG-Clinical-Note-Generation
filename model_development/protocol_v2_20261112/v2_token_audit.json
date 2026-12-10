@@ -1,0 +1,20 @@
+{
+  "train": {
+    "records": 67,
+    "mean_total_tokens": 2413.8805970149256,
+    "max_total_tokens": 4609,
+    "max_prompt_tokens": 3816,
+    "max_completion_and_ending_tokens": 1234,
+    "over_6144": 0,
+    "all_prefixes_match": true
+  },
+  "valid": {
+    "records": 20,
+    "mean_total_tokens": 2336.2,
+    "max_total_tokens": 3198,
+    "max_prompt_tokens": 2422,
+    "max_completion_and_ending_tokens": 1086,
+    "over_6144": 0,
+    "all_prefixes_match": true
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "completed_at": "2026-11-12T12:12:25.811502-05:00",
+  "mask_math_only_one_AST_change": true,
+  "cases": 87,
+  "before_padding_error_cases": 87,
+  "after_padding_error_cases": 0,
+  "all_prompt_excluded": true,
+  "all_assistant_first_EOS_included": true,
+  "synthetic_before_supervised": 9,
+  "synthetic_after_supervised": 8,
+  "corrected_padding_gradient_zero": true,
+  "mixed_length_boundary_passed": true,
+  "fixed_generation_cases": [
+    {
+      "split": "train",
+      "encounter_id": "D2N063",
+      "dataset": "aci",
+      "input_tokens": 2235
+    },
+    {
+      "split": "train",
+      "encounter_id": "D2N004",
+      "dataset": "virtassist",
+      "input_tokens": 2150
+    },
+    {
+      "split": "train",
+      "encounter_id": "D2N021",
+      "dataset": "virtscribe",
+      "input_tokens": 3816
+    },
+    {
+      "split": "valid",
+      "encounter_id": "D2N087",
+      "dataset": "aci",
+      "input_tokens": 2422
+    },
+    {
+      "split": "valid",
+      "encounter_id": "D2N070",
+      "dataset": "virtassist",
+      "input_tokens": 2226
+    },
+    {
+      "split": "valid",
+      "encounter_id": "D2N074",
+      "dataset": "virtscribe",
+      "input_tokens": 1952
+    }
+  ],
+  "training_started": false
+}

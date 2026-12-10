@@ -1,0 +1,197 @@
+{
+  "experiment_id": "E2_incremental_template_fix_after_E1",
+  "status": "planned_not_executed",
+  "created_at": "2026-11-15T18:01:53.646409-05:00",
+  "scope": {
+    "training_executed": false,
+    "generation_executed": false,
+    "Test1_allowed": false,
+    "allowed_data": [
+      "train.jsonl",
+      "valid.jsonl"
+    ],
+    "existing_files_must_remain_unchanged": true,
+    "no_package_or_cached_model_edits": true
+  },
+  "question": "Does replacing the empty-think training template improve generated-note format and repetition when the E1 padding correction is held fixed?",
+  "naming_deviation": {
+    "historical_E2_proposal": "Template-only relative to original E0; original padding boundary retained.",
+    "current_E2": "Incremental template change relative to E1; corrected padding retained.",
+    "historical_combined_arm": "Conceptually the padding-plus-template arm proposed separately in prior records.",
+    "reason": "Follow the current agreed continuation from E1 without reintroducing the known padding defect. Do not rename or rewrite historical experiments.",
+    "estimand": "Conditional effect of template correction given corrected padding; not a complete 2x2 ablation or interaction estimate."
+  },
+  "baseline": {
+    "experiment": "E1_padding_mask_fix",
+    "step": 134,
+    "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/selected_adapter",
+    "adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384",
+    "retrain": false,
+    "reselect": false
+  },
+  "intervention": {
+    "template_source": "./model_development/pipeline_audit_20261112_112506_296189/official_tokenizer_config_reference_only.json",
+    "reference_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "source_file_sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+    "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "method": "Process-local tokenizer.chat_template override in a fresh experiment runner, using only cached pinned chat_template. Do not replace vocabulary, token IDs, model config, or weights.",
+    "observed_rendering_delta_all87": "Only the inserted empty think block is removed; four supervised tokens per example. Inference token IDs identical for all 87.",
+    "loss": "Identical E1 corrected_loss.py exclusive upper bound",
+    "loss_source_sha256": "899dbea26fb0da5f1fbcda54d1602ef3d0b4c385bcb9fcde3761f299a3aeafd7",
+    "start_from": "Original pinned base with fresh LoRA; do not resume E1 weights.",
+    "CacheDataset_itemlen": "Leave unchanged; preserve sample order/RNG consumption; length-sorting fix is separate."
+  },
+  "training": {
+    "batch_size": 1,
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 201,
+    "learning_rate": 1e-05,
+    "lora_parameters": {
+      "rank": 8,
+      "dropout": 0.0,
+      "scale": 20.0
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 6144,
+    "model": "artifacts/models/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "num_layers": 16,
+    "optimizer": "adam",
+    "optimizer_config": {
+      "adam": {},
+      "adamw": {},
+      "muon": {},
+      "sgd": {},
+      "adafactor": {}
+    },
+    "resume_adapter_file": null,
+    "save_every": 67,
+    "seed": 0,
+    "steps_per_eval": 67,
+    "steps_per_report": 1,
+    "trust_remote_code": false,
+    "val_batches": -1
+  },
+  "preflight_required_before_training": [
+    "Recheck all source hashes and exact dependency versions; create a unique empty run directory; no existing output overwrite.",
+    "Explicitly load only Train 67 and Validation 20; do not use generic directory loaders that may read a test split.",
+    "Verify actual MLX tokenizer wrapper uses the override in dataset construction, training, saved-checkpoint evaluation, and reload; helper loads must not restore the old template.",
+    "Recheck all87 prefix/token/length assertions using actual runner; all examples have supervised targets and no truncation.",
+    "Run synthetic mixed-length/32-boundary mask and gradient checks: prompt/pad excluded, first assistant token and EOS included, pad gradient zero.",
+    "Compare planned per-update example order to preserved E1 schedule; hold RNG consumption and LoRA initialization policy fixed. Record the actual order without altering RNG.",
+    "Instrument finite losses/gradients, optimizer update count, gradient norm, checkpoint parameter changes without changing math; record installed-source and runner hashes.",
+    "Assert exact EOS set, no penalties/extra stops, identical prompt token arrays per arm for all23 cases, input+output budget<=16384."
+  ],
+  "checkpoint_evaluation": {
+    "candidate_steps": [
+      67,
+      134,
+      201
+    ],
+    "examples": 20,
+    "serialization": "Same candidate no-empty-think template for Base, fixed E1-134, and all E2 checkpoints.",
+    "loss": "token-weighted cross entropy; same E1 corrected mask for every model",
+    "expected_supervised_tokens": 12419,
+    "historical_E1_tokens": 12499,
+    "historical_E1_loss_not_directly_comparable": true,
+    "evaluate_actual_saved_weights": true,
+    "online_eval_completed_updates": [
+      0,
+      66,
+      133,
+      200
+    ],
+    "selection_rule": "Minimum full Validation loss; earliest saved E2 checkpoint within absolute 0.0001 of minimum.",
+    "tie_threshold_not_significance_test": true
+  },
+  "generation": {
+    "case_manifest": "./model_development/E2_planning_20261115/generation_case_manifest.json",
+    "cases_per_arm": 23,
+    "primary_arms": [
+      "E1_fixed134",
+      "E2_fixed134"
+    ],
+    "secondary_arm": "If E2 selected step !=134, evaluate E2_selected on the same23; reuse the same E1 control. No generation-based checkpoint reselection.",
+    "generation_parameters": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0,
+      "seed_per_encounter": 0,
+      "max_output_tokens": 4096,
+      "prefill_step_size": 512,
+      "max_kv_size": null,
+      "kv_bits": null,
+      "repetition_penalty": null,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "extra_stop_strings": [],
+      "eos_token_ids": [
+        151643,
+        151645
+      ],
+      "eos_token_names": {
+        "151643": "<|endoftext|>",
+        "151645": "<|im_end|>"
+      }
+    },
+    "operational_context_budget": 16384,
+    "truncate_input": false,
+    "prompt_rule": "Byte-identical v2 user instruction plus unchanged dialogue; no reference in prompt.",
+    "template": "Candidate no-empty-think template for both arms after exact input token equality preflight.",
+    "first_attempts": "Complete all primary 4096-token attempts before paired length retries; report first attempts separately.",
+    "retry_rule": "For any length-limited pair, preserve outputs and rerun BOTH comparison arms at8192 with the same seed/prompt. If either remains incomplete or overflows context, halt subsequent generation and record unattempted cases. No automatic parameter changes.",
+    "raw_output": "Save raw text, generated IDs including terminal EOS, finish reason, elapsed time, hashes; no tag stripping."
+  },
+  "metrics": {
+    "primary": [
+      "unexpected-tag case count and per-case literal count",
+      "EOS completion count and rate at4096; length and empty-output counts",
+      "per-case and median rep4; paired differences"
+    ],
+    "secondary": [
+      "output token count including EOS",
+      "unique token ratio excluding EOS",
+      "normalized duplicate sentence/paragraph diagnostics with tag/header caveats",
+      "terminal token ID and context compliance"
+    ],
+    "rep4": "1 - distinct contiguous token four-grams / total contiguous token four-grams, excluding EOS; short-output and empty-output flags reported separately.",
+    "unexpected_tags": [
+      "<tool_call>",
+      "</tool_call>",
+      "<think>",
+      "</think>"
+    ],
+    "grouping": [
+      "all20 Validation (main development group)",
+      "three Train cases separately",
+      "six E1 anchors separately; three Validation anchors already belong to the20, not extra observations"
+    ],
+    "limitations": "Lexical repetition is not clinical error; short/empty outputs cannot be treated as good notes because repetition is low."
+  },
+  "decision_rule": {
+    "checkpoint_selection": "Validation loss rule only; generation does not choose a replacement checkpoint.",
+    "technical_readiness_gate": "For the selected E2 checkpoint: zero unexpected-tag cases, all23 nonempty and EOS-terminated at4096, and Validation20 median rep4 no higher than E1 under identical inputs. Report each gate separately and per-case regressions; these are engineering gates, not statistical or clinical efficacy claims.",
+    "failure": "Preserve all outputs, report mixed/negative result, no silent protocol change, no automatic Test1 run.",
+    "primary_causal_comparison": "Fixed134 versus fixed134. If selected checkpoint differs, keep its comparison secondary because update count differs.",
+    "seeds": "Seed0 only for this bounded experiment. Multiple paired seeds deferred to a separately planned robustness experiment; no population-level or interaction claim."
+  },
+  "outputs_on_future_execution": [
+    "preflight and source manifest",
+    "actual step-to-example schedule and training metrics",
+    "67/134/201 checkpoint hashes",
+    "common-template validation scores and selection",
+    "raw generation attempts and paired metrics",
+    "technical report and limitations",
+    "new experiment-local development log; original cumulative log unchanged unless separately authorized"
+  ],
+  "not_in_this_task": [
+    "Training",
+    "Generation",
+    "Test1 access or evaluation",
+    "clinical scoring",
+    "automatic E3 or repeated hyperparameter search"
+  ]
+}

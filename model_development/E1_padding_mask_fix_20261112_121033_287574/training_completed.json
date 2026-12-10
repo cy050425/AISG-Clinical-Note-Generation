@@ -1,0 +1,21 @@
+{
+  "completed_at": "2026-11-12T12:43:14.536993-05:00",
+  "iterations": 201,
+  "all_losses_finite": true,
+  "checkpoints": {
+    "67": {
+      "path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/adapters/0000067_adapters.safetensors",
+      "sha256": "6652adfcf21a60e7956bbb98e36a343e3f393937c75bbbe14a256ba1091167a2"
+    },
+    "134": {
+      "path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/adapters/0000134_adapters.safetensors",
+      "sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384"
+    },
+    "201": {
+      "path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/adapters/0000201_adapters.safetensors",
+      "sha256": "79cec00c0542cb3f29dba12b608d882e99233034a70cfc21c06d268bbb8bb46f"
+    }
+  },
+  "loss_definition": "corrected_loss",
+  "test1_accessed": false
+}

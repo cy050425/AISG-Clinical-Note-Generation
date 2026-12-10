@@ -1,0 +1,23 @@
+{
+  "completed_at": "2026-11-12T12:49:04.203971-05:00",
+  "selected": {
+    "arm": "E1",
+    "step": 134,
+    "epoch": 2.0,
+    "validation_examples": 20,
+    "supervised_tokens": 12499,
+    "validation_loss": 0.9477358460426331,
+    "loss_definition": "corrected_loss",
+    "adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384",
+    "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/step_0000134",
+    "seconds": 66.56497287499951
+  },
+  "selected_adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/selected_adapter",
+  "selected_adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384",
+  "rule": "Lowest full corrected validation loss; earliest E1 step within 0.0001 of minimum",
+  "E0_fixed134_validation_loss": 0.948432981967926,
+  "base_validation_loss": 2.0030150413513184,
+  "E1_minus_E0_validation_loss": -0.0006971359252929688,
+  "clinical_improvement_established": false,
+  "test1_accessed": false
+}

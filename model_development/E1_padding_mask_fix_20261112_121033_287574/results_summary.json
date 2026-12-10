@@ -1,0 +1,280 @@
+{
+  "completed_at": "2026-11-12T13:01:18.383448-05:00",
+  "experiment_id": "E1_padding_mask_fix",
+  "training": {
+    "iterations": 201,
+    "first_loss": 2.0040736198425293,
+    "last_loss": 1.0299956798553467,
+    "epoch_summaries": [
+      {
+        "epoch": 1,
+        "steps": 67,
+        "mean_step_training_loss": 1.1745010116207066,
+        "token_weighted_online_training_loss": 1.1678301833088918,
+        "note": "Online per-update losses; weights change throughout the epoch."
+      },
+      {
+        "epoch": 2,
+        "steps": 67,
+        "mean_step_training_loss": 0.8153137938300176,
+        "token_weighted_online_training_loss": 0.831358089161409,
+        "note": "Online per-update losses; weights change throughout the epoch."
+      },
+      {
+        "epoch": 3,
+        "steps": 67,
+        "mean_step_training_loss": 0.6379251271041472,
+        "token_weighted_online_training_loss": 0.667533046154837,
+        "note": "Online per-update losses; weights change throughout the epoch."
+      }
+    ],
+    "peak_memory_GB": 7.107247234,
+    "online_validation": [
+      {
+        "timestamp": "2026-11-12T12:15:42.073194-05:00",
+        "kind": "validation_online",
+        "completed_updates": 0,
+        "loss_definition": "E1_corrected_exclusive_upper_bound",
+        "iteration": 0,
+        "val_loss": 2.0030150413513184,
+        "val_time": 66.87390558300103
+      },
+      {
+        "timestamp": "2026-11-12T12:24:50.483538-05:00",
+        "kind": "validation_online",
+        "completed_updates": 66,
+        "loss_definition": "E1_corrected_exclusive_upper_bound",
+        "iteration": 66,
+        "val_loss": 0.9990593791007996,
+        "val_time": 66.49597037499916
+      },
+      {
+        "timestamp": "2026-11-12T12:33:55.708346-05:00",
+        "kind": "validation_online",
+        "completed_updates": 133,
+        "loss_definition": "E1_corrected_exclusive_upper_bound",
+        "iteration": 133,
+        "val_loss": 0.9482595920562744,
+        "val_time": 66.30179283399957
+      },
+      {
+        "timestamp": "2026-11-12T12:43:03.122747-05:00",
+        "kind": "validation_online",
+        "completed_updates": 200,
+        "loss_definition": "E1_corrected_exclusive_upper_bound",
+        "iteration": 200,
+        "val_loss": 0.9729450941085815,
+        "val_time": 66.35965766699883
+      }
+    ]
+  },
+  "saved_validation": [
+    {
+      "arm": "Base",
+      "step": 0,
+      "epoch": 0.0,
+      "validation_examples": 20,
+      "supervised_tokens": 12499,
+      "validation_loss": 2.0030150413513184,
+      "loss_definition": "corrected_loss",
+      "adapter_sha256": null,
+      "adapter_path": null,
+      "seconds": 63.274643417000334
+    },
+    {
+      "arm": "E0",
+      "step": 134,
+      "epoch": 2.0,
+      "validation_examples": 20,
+      "supervised_tokens": 12499,
+      "validation_loss": 0.948432981967926,
+      "loss_definition": "corrected_loss",
+      "adapter_sha256": "1df2afa476d57ec7a5ea10605fcc63a5cdfdaa4b054be4717371f4f78442fb10",
+      "adapter_path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/selected_adapter",
+      "seconds": 68.40068216600048
+    },
+    {
+      "arm": "E1",
+      "step": 67,
+      "epoch": 1.0,
+      "validation_examples": 20,
+      "supervised_tokens": 12499,
+      "validation_loss": 0.9967857003211975,
+      "loss_definition": "corrected_loss",
+      "adapter_sha256": "6652adfcf21a60e7956bbb98e36a343e3f393937c75bbbe14a256ba1091167a2",
+      "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/step_0000067",
+      "seconds": 67.36653495800056
+    },
+    {
+      "arm": "E1",
+      "step": 134,
+      "epoch": 2.0,
+      "validation_examples": 20,
+      "supervised_tokens": 12499,
+      "validation_loss": 0.9477358460426331,
+      "loss_definition": "corrected_loss",
+      "adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384",
+      "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/step_0000134",
+      "seconds": 66.56497287499951
+    },
+    {
+      "arm": "E1",
+      "step": 201,
+      "epoch": 3.0,
+      "validation_examples": 20,
+      "supervised_tokens": 12499,
+      "validation_loss": 0.9697649478912354,
+      "loss_definition": "corrected_loss",
+      "adapter_sha256": "79cec00c0542cb3f29dba12b608d882e99233034a70cfc21c06d268bbb8bb46f",
+      "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/step_0000201",
+      "seconds": 66.6372709590014
+    }
+  ],
+  "selection": {
+    "completed_at": "2026-11-12T12:49:04.203971-05:00",
+    "selected": {
+      "arm": "E1",
+      "step": 134,
+      "epoch": 2.0,
+      "validation_examples": 20,
+      "supervised_tokens": 12499,
+      "validation_loss": 0.9477358460426331,
+      "loss_definition": "corrected_loss",
+      "adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384",
+      "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/step_0000134",
+      "seconds": 66.56497287499951
+    },
+    "selected_adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/selected_adapter",
+    "selected_adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384",
+    "rule": "Lowest full corrected validation loss; earliest E1 step within 0.0001 of minimum",
+    "E0_fixed134_validation_loss": 0.948432981967926,
+    "base_validation_loss": 2.0030150413513184,
+    "E1_minus_E0_validation_loss": -0.0006971359252929688,
+    "clinical_improvement_established": false,
+    "test1_accessed": false
+  },
+  "stability_initial4096": [
+    {
+      "split": "train",
+      "arm": "E0",
+      "cases": 3,
+      "EOS_count": 2,
+      "EOS_rate": 0.6666666666666666,
+      "median_output_tokens": 716,
+      "median_rep4": 0.3904494382022472,
+      "median_unique_token_ratio": 0.3104895104895105,
+      "cases_with_repeated_sentences": 3,
+      "cases_with_repeated_paragraphs": 3,
+      "cases_with_tool_call_close": 3,
+      "output_limit_cases": 1
+    },
+    {
+      "split": "train",
+      "arm": "E1",
+      "cases": 3,
+      "EOS_count": 3,
+      "EOS_rate": 1,
+      "median_output_tokens": 1017,
+      "median_rep4": 0.285472972972973,
+      "median_unique_token_ratio": 0.3697478991596639,
+      "cases_with_repeated_sentences": 3,
+      "cases_with_repeated_paragraphs": 3,
+      "cases_with_tool_call_close": 3,
+      "output_limit_cases": 0
+    },
+    {
+      "split": "valid",
+      "arm": "E0",
+      "cases": 3,
+      "EOS_count": 1,
+      "EOS_rate": 0.3333333333333333,
+      "median_output_tokens": 4096,
+      "median_rep4": 0.9186415831908136,
+      "median_unique_token_ratio": 0.047119140625,
+      "cases_with_repeated_sentences": 3,
+      "cases_with_repeated_paragraphs": 3,
+      "cases_with_tool_call_close": 3,
+      "output_limit_cases": 2
+    },
+    {
+      "split": "valid",
+      "arm": "E1",
+      "cases": 3,
+      "EOS_count": 3,
+      "EOS_rate": 1,
+      "median_output_tokens": 977,
+      "median_rep4": 0.07651006711409392,
+      "median_unique_token_ratio": 0.42249240121580545,
+      "cases_with_repeated_sentences": 3,
+      "cases_with_repeated_paragraphs": 3,
+      "cases_with_tool_call_close": 3,
+      "output_limit_cases": 0
+    },
+    {
+      "split": "all",
+      "arm": "E0",
+      "cases": 6,
+      "EOS_count": 3,
+      "EOS_rate": 0.5,
+      "median_output_tokens": 2721.0,
+      "median_rep4": 0.6955353966624709,
+      "median_unique_token_ratio": 0.13954470042402417,
+      "cases_with_repeated_sentences": 6,
+      "cases_with_repeated_paragraphs": 6,
+      "cases_with_tool_call_close": 6,
+      "output_limit_cases": 3
+    },
+    {
+      "split": "all",
+      "arm": "E1",
+      "cases": 6,
+      "EOS_count": 6,
+      "EOS_rate": 1,
+      "median_output_tokens": 982.5,
+      "median_rep4": 0.183871743389381,
+      "median_unique_token_ratio": 0.3802479653278634,
+      "cases_with_repeated_sentences": 6,
+      "cases_with_repeated_paragraphs": 6,
+      "cases_with_tool_call_close": 6,
+      "output_limit_cases": 0
+    }
+  ],
+  "stability_status": {
+    "completed_at": "2026-11-12T12:59:37.518539-05:00",
+    "initial_attempts": 12,
+    "total_attempts": 14,
+    "retry_encounters_required": [
+      "D2N063",
+      "D2N070",
+      "D2N074"
+    ],
+    "halted_after_8192_incomplete": true,
+    "unattempted_retries": [
+      "D2N070",
+      "D2N074"
+    ],
+    "initial_EOS_counts": {
+      "E0": 3,
+      "E1": 6
+    },
+    "case_count_per_arm": 6,
+    "protocol_changed": false,
+    "test1_accessed": false,
+    "clinical_evaluation": false
+  },
+  "integrity": {
+    "verified_at": "2026-11-12T13:01:18.383105-05:00",
+    "protected_file_count": 109,
+    "all_protected_hashes_match": true,
+    "existing_development_log_prefix_unchanged": true,
+    "mask_errors_after": 0,
+    "training_iterations": 201,
+    "all_saved_checkpoint_weights_finite": true,
+    "initial_generation_attempts": 12,
+    "all_generation_hashes_match": true,
+    "runtime_error_files": [],
+    "E0_checkpoint_reselected": false,
+    "v2_protocol_changed": false,
+    "test1_accessed": false
+  }
+}

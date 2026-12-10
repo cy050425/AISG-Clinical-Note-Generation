@@ -1,0 +1,61 @@
+{
+  "protocol_id": "aisg-generation-v2",
+  "status": "frozen_after_validation_pilot",
+  "created_at": "2026-11-12T02:22:09.475511-05:00",
+  "model_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "tokenizer_id": "mlx-community/Qwen3-4B-Instruct-2507-4bit",
+  "revision": "50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "model_path": "artifacts/models/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+  "system_prompt": null,
+  "user_instruction": "You are a clinical documentation assistant. Generate an outpatient clinical note based only on the doctor-patient conversation below. Do not invent clinical facts.\n\nReturn only the clinical note, with no introductory explanation, closing commentary, signature, or placeholders.\nUse concise clinical section headings appropriate to the documented encounter, such as CHIEF COMPLAINT, HISTORY OF PRESENT ILLNESS, MEDICAL HISTORY, MEDICATIONS, ALLERGIES, SOCIAL HISTORY, FAMILY HISTORY, REVIEW OF SYSTEMS, VITALS, PHYSICAL EXAM, RESULTS, and ASSESSMENT AND PLAN. Include only sections supported by the conversation; do not fill a template with assumed findings.\nDocument only information explicitly stated in the conversation. Do not infer normal examinations, negative symptoms, allergies, substance use, or family history from silence. Do not add diagnoses, measurements, dates, medication doses or durations, tests, advice, or follow-up that were not stated.\nPreserve the stated uncertainty, negation, timing, medication details, and clinician plan. Distinguish patient-reported history from examination findings and proposed care. If information is missing or ambiguous, omit the unsupported detail rather than guessing.\n\nConversation:\n",
+  "user_content_rule": "user_instruction + unmodified dialogue; no reference note or dataset label",
+  "chat_template": "snapshot/chat_template.jinja",
+  "add_generation_prompt": true,
+  "enable_thinking_argument": null,
+  "generation": {
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.0,
+    "seed_per_encounter": 0,
+    "max_output_tokens": 4096,
+    "prefill_step_size": 512,
+    "max_kv_size": null,
+    "kv_bits": null,
+    "repetition_penalty": null,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "extra_stop_strings": [],
+    "eos_token_ids": [
+      151643,
+      151645
+    ],
+    "eos_token_names": {
+      "151643": "<|endoftext|>",
+      "151645": "<|im_end|>"
+    }
+  },
+  "operational_context_budget": 16384,
+  "native_context_limit": 262144,
+  "truncate_input": false,
+  "overflow_policy": "Assert prompt_tokens + output_budget <= 16384. Never truncate. Halt on input overflow. For finish_reason=length, keep original output, rerun both arms for that encounter at 8192 with identical seed and prompts; if either still incomplete or exceeds context budget, halt and document protocol deviation before evaluation. Never score a truncated note as complete.",
+  "pilot_selection": "For each dataset group in valid.csv, select greatest prompt token count; ties by encounter_id. No reference text used in selection.",
+  "pilot_expected_ids": [
+    "D2N070",
+    "D2N074",
+    "D2N087"
+  ],
+  "test1_accessed": false,
+  "rationale": {
+    "prompt": "Original Instruction retained verbatim as prefix, followed by generic documentation and supported-facts constraints. New train/valid prompt copies match inference exactly; original completions and source files are preserved.",
+    "decoding": "Greedy argmax provides a controlled single-output comparison; does not guarantee clinical factuality or cross-platform bitwise determinism. top_p is inactive at temperature zero.",
+    "output_budget": "4096 exceeds observed train/valid reference completion maxima (1234/1086) by over three times; EOS required for completion. Native context is not a memory guarantee.",
+    "format": "Optional headings drawn from Train note conventions, with no placeholders, signature or commentary. No required empty sections and no reference-specific headings. Raw output remains unedited for scoring.",
+    "revision": "v1 three-case pilot completed technically but generated unsupported normal findings, measurements/durations and boilerplate. One documented generic prompt revision; same 3 Validation cases, no Test1 access. No further prompt search in this task."
+  },
+  "original_training_instruction": "You are a clinical documentation assistant. Generate an outpatient clinical note based only on the doctor-patient conversation below. Do not invent clinical facts.\n\n",
+  "data_directory": "./model_development/protocol_v2_20261112/finetune_data",
+  "frozen_at": "2026-11-12T02:26:51.154279-05:00",
+  "validation_pilot_summary": "./model_development/protocol_v2_20261112/pilot_20261112_022211_196820/summary.json",
+  "clinical_factuality_guaranteed": false
+}

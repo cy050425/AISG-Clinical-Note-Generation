@@ -1,0 +1,18 @@
+{
+  "updates": 201,
+  "checkpoints": {
+    "67": {
+      "path": "./model_development/E2_template_fix_20261115_preflight/adapters/0000067_adapters.safetensors",
+      "sha256": "40756b54522d2e32873ad73ea92f9a15037547a1f4977c699d98c993e06a65dd"
+    },
+    "134": {
+      "path": "./model_development/E2_template_fix_20261115_preflight/adapters/0000134_adapters.safetensors",
+      "sha256": "15eeac48b6f922c762e4a7bd3f8e2b31c4377bbae0000940ffff7875642c700c"
+    },
+    "201": {
+      "path": "./model_development/E2_template_fix_20261115_preflight/adapters/0000201_adapters.safetensors",
+      "sha256": "7430ffc0596ba6641681921ac8a8ff196199e3352311e7b3d6328804c9d94408"
+    }
+  },
+  "test1_used": false
+}

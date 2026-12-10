@@ -1,0 +1,20 @@
+note_section,evaluation_element(s)
+CHIEF COMPLAINT,Reason for visit
+HISTORY OF PRESENT ILLNESS,Relevant history
+MEDICAL HISTORY,Relevant history
+SURGICAL HISTORY,Relevant history
+SOCIAL HISTORY,Relevant history
+FAMILY HISTORY,Relevant history
+MEDICATIONS,Relevant history
+ALLERGIES,Relevant history
+REVIEW OF SYSTEMS,Relevant history
+PHYSICAL EXAM,Physical examination
+VITALS,Physical examination
+ASSESSMENT,Assessment
+PLAN,Plan
+INSTRUCTIONS,Plan
+PROCEDURE,Plan
+ASSESSMENT AND PLAN,Assessment|Plan
+BIRTH HISTORY,Relevant history
+SUBJECTIVE,Reason for visit|Relevant history
+RESULTS,

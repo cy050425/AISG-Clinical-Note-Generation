@@ -221,3 +221,51 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# AISG: local-only inputs, derived clinical text, model artifacts and credentials
+.DS_Store
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+*credentials*.json
+*secret*.json
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.npz
+*.npy
+*.zip
+*.xlsx
+*.docx
+*.pptx
+*.pdf
+artifacts/
+data/local/
+**/finetune_data/
+**/adapters/
+**/selected_adapter/
+**/step_*/
+**/attempts/
+**/generation/
+**/raw_logits/
+**/plot_cache/
+**/plot_runtime_cache/
+**/eda_output/
+**/*_PRIVATE*
+**/source_corpus*
+**/package_data*
+**/*generated_note*
+**/raw_output.txt
+**/*token_ids*
+**/*token_stream*
+**/prepared_inputs.json
+**/original_references*
+**/evaluation_with_original_reference.csv
+**/aci_bench_127_cleaned_with_text.csv
+**/encounter_features.csv
+# Training logs below were explicitly reviewed; other .log files stay ignored.
+!model_development/**/training_console.log

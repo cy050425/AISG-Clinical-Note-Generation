@@ -1,0 +1,17 @@
+{
+  "checked_files": 4180,
+  "checked_bytes": 1867946057,
+  "changed": 0,
+  "missing": 0,
+  "method": "SHA-256 and size compared before/after publication work; source files read only; no timestamp restoration",
+  "exclusions_from_fingerprint_scan": [
+    ".DS_Store",
+    "symlinks and symlink targets",
+    ".git",
+    "node_modules",
+    "__pycache__",
+    ".venv"
+  ],
+  "new_training": false,
+  "new_generation": false
+}

@@ -1,0 +1,38 @@
+adapter_path: ./model_development/protocol_v2_20261112/main_runs/ASSIGNED_BY_RUNNER
+batch_size: 1
+clear_cache_threshold: 0
+config: null
+data: ./model_development/protocol_v2_20261112/finetune_data
+fine_tune_type: lora
+grad_accumulation_steps: 1
+grad_checkpoint: true
+iters: 201
+learning_rate: 1.0e-05
+lora_parameters:
+  rank: 8
+  dropout: 0.0
+  scale: 20.0
+lr_schedule: null
+mask_prompt: true
+max_seq_length: 6144
+model: artifacts/models/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b
+num_layers: 16
+optimizer: adam
+optimizer_config:
+  adam: {}
+  adamw: {}
+  muon: {}
+  sgd: {}
+  adafactor: {}
+project_name: null
+report_to: null
+resume_adapter_file: null
+save_every: 67
+seed: 0
+steps_per_eval: 67
+steps_per_report: 1
+test: false
+test_batches: 500
+train: true
+trust_remote_code: false
+val_batches: -1

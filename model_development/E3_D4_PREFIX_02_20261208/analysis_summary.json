@@ -1,0 +1,315 @@
+{
+  "at": "2026-12-08T15:26:47.129808-05:00",
+  "decision": {
+    "experiment_id": "E3-D4-PREFIX-02",
+    "operational_result": "completed_and_audited",
+    "scientific_classification": "C",
+    "A_conditions": {
+      "E2_reference_EOS_5_of_5": false,
+      "E3_reference_nonEOS_at_least3": false,
+      "mean_delta_EOS_NLL_at_least_0_5": false,
+      "other7_new_EOS_loss_at_most1": true
+    },
+    "B_conditions": {
+      "E3_reference_EOS_5_of_5": false,
+      "E2_matches_at_least4_of5_in_at_least4_cases": true
+    },
+    "observations": {
+      "new5_E2_reference_EOS": 4,
+      "new5_E3_reference_EOS": 4,
+      "new5_mean_delta_EOS_NLL": -0.1978194933748057,
+      "other7_new_EOS_loss": 0,
+      "new5_E2_on_E3cycle_matches": {
+        "D2N004": 3,
+        "D2N063": 5,
+        "D2N071": 5,
+        "D2N077": 5,
+        "D2N080": 5
+      }
+    },
+    "recommended_next_action": "Close current mechanism investigation and document negative/mixed E3 results; maintain E3 nonadoption and historical checkpoint/PAP choices. No further probes, sweeps, training or generation in this scope.",
+    "not_claimed": [
+      "EOS supervision is causal",
+      "Path hypothesis fully confirmed",
+      "Free generation escape proven",
+      "Generalization or clinical performance improved"
+    ],
+    "new_model_calls_for_analysis": 0,
+    "criteria_changed_after_results": false
+  },
+  "numerical_errors": {
+    "endpoint_NLL_max": 1.8357971711679966e-06,
+    "endpoint_probability_max": 1.672889545556444e-06,
+    "endpoint_entropy_max": 2.225911868158903e-06,
+    "body_NLL_max": 2.8573314665436556e-06,
+    "body_probability_max": 2.094016247289332e-06,
+    "body_entropy_max": 4.170982214279917e-06,
+    "endpoint_same_FP64_max": 4.994404889657744e-11,
+    "endpoint_native_NLL_difference_max": 0.1226922885418702,
+    "body_native_NLL_difference_max": 0.12373134463579305,
+    "endpoint_native_raw_argmax_difference_count": 0,
+    "endpoint_native_tie_count": 14
+  },
+  "resources": {
+    "model_seconds": 2155.5848865001462,
+    "peak_RSS_GiB": 2.6939239501953125,
+    "peak_MLX_GiB": 3.7678062468767166,
+    "forward_disk_MiB": 199.57063674926758,
+    "tokens_new_run": 297936,
+    "tokens_prior_run": 2196,
+    "tokens_both_runs": 300132,
+    "limits_per_run": {
+      "prompt_tokens": 230391,
+      "forced_tokens": 67617,
+      "total_tokens": 298008,
+      "saved_endpoint_vectors": 390,
+      "reference_endpoint_vectors": 36,
+      "body_token_scores": 26325,
+      "trajectories_started": 108,
+      "wall_seconds": 7200,
+      "disk_bytes": 2147483648,
+      "peak_RSS_bytes": 17179869184
+    }
+  },
+  "table_rows": {
+    "reference": 36,
+    "prefix_views": 426,
+    "cycle": 33,
+    "cases": 12,
+    "first_shared_divergence": 36,
+    "saved_terminal": 39
+  },
+  "groups": {
+    "all12": {
+      "cases": [
+        "D2N004",
+        "D2N021",
+        "D2N063",
+        "D2N071",
+        "D2N077",
+        "D2N080",
+        "D2N082",
+        "D2N086",
+        "D2N073",
+        "D2N075",
+        "D2N068",
+        "D2N087"
+      ],
+      "models": {
+        "Base": {
+          "reference_EOS_count": 1,
+          "denominator": 12,
+          "EOS_NLL_mean": 7.680029102123762,
+          "body_tokens": 8763,
+          "body_NLL_token_weighted": 1.8905053018672773,
+          "body_NLL_case_mean": 1.9042835503073554
+        },
+        "E2-201": {
+          "reference_EOS_count": 10,
+          "denominator": 12,
+          "EOS_NLL_mean": 0.4527320446440137,
+          "body_tokens": 8763,
+          "body_NLL_token_weighted": 0.9233168170198044,
+          "body_NLL_case_mean": 0.9280696296919061
+        },
+        "E3-201": {
+          "reference_EOS_count": 11,
+          "denominator": 12,
+          "EOS_NLL_mean": 0.36051104077999546,
+          "body_tokens": 8763,
+          "body_NLL_token_weighted": 0.9659235135858107,
+          "body_NLL_case_mean": 0.968778224807647
+        }
+      },
+      "paired_E3_minus_E2": {
+        "body_case_mean_delta": 0.040708595115740924,
+        "body_case_median_delta": 0.008370489487980526,
+        "body_increased_count": 8,
+        "body_decreased_count": 4,
+        "EOS_NLL_mean_delta": -0.09222100386401817,
+        "EOS_NLL_increased_count": 3,
+        "EOS_NLL_decreased_count": 9
+      }
+    },
+    "train3": {
+      "cases": [
+        "D2N004",
+        "D2N021",
+        "D2N063"
+      ],
+      "models": {
+        "Base": {
+          "reference_EOS_count": 0,
+          "denominator": 3,
+          "EOS_NLL_mean": 10.133888156304094,
+          "body_tokens": 2166,
+          "body_NLL_token_weighted": 1.865094517544335,
+          "body_NLL_case_mean": 1.8555171074124377
+        },
+        "E2-201": {
+          "reference_EOS_count": 3,
+          "denominator": 3,
+          "EOS_NLL_mean": 0.28302528206650496,
+          "body_tokens": 2166,
+          "body_NLL_token_weighted": 0.6016340692858023,
+          "body_NLL_case_mean": 0.5854040269135359
+        },
+        "E3-201": {
+          "reference_EOS_count": 3,
+          "denominator": 3,
+          "EOS_NLL_mean": 0.23295993185000916,
+          "body_tokens": 2166,
+          "body_NLL_token_weighted": 0.7936346455177892,
+          "body_NLL_case_mean": 0.7747517985641351
+        }
+      },
+      "paired_E3_minus_E2": {
+        "body_case_mean_delta": 0.1893477716505992,
+        "body_case_median_delta": 0.17363283674005653,
+        "body_increased_count": 3,
+        "body_decreased_count": 0,
+        "EOS_NLL_mean_delta": -0.05006535021649583,
+        "EOS_NLL_increased_count": 0,
+        "EOS_NLL_decreased_count": 3
+      }
+    },
+    "valid9": {
+      "cases": [
+        "D2N071",
+        "D2N077",
+        "D2N080",
+        "D2N082",
+        "D2N086",
+        "D2N073",
+        "D2N075",
+        "D2N068",
+        "D2N087"
+      ],
+      "models": {
+        "Base": {
+          "reference_EOS_count": 1,
+          "denominator": 9,
+          "EOS_NLL_mean": 6.862076084063652,
+          "body_tokens": 6597,
+          "body_NLL_token_weighted": 1.898848451608598,
+          "body_NLL_case_mean": 1.9205390312723278
+        },
+        "E2-201": {
+          "reference_EOS_count": 7,
+          "denominator": 9,
+          "EOS_NLL_mean": 0.5093009655031833,
+          "body_tokens": 6597,
+          "body_NLL_token_weighted": 1.0289352544295132,
+          "body_NLL_case_mean": 1.0422914972846962
+        },
+        "E3-201": {
+          "reference_EOS_count": 8,
+          "denominator": 9,
+          "EOS_NLL_mean": 0.40302807708999094,
+          "body_tokens": 6597,
+          "body_NLL_token_weighted": 1.0224913001911367,
+          "body_NLL_case_mean": 1.0334537002221509
+        }
+      },
+      "paired_E3_minus_E2": {
+        "body_case_mean_delta": -0.008837797062545172,
+        "body_case_median_delta": 0.0026677831505343974,
+        "body_increased_count": 5,
+        "body_decreased_count": 4,
+        "EOS_NLL_mean_delta": -0.1062728884131923,
+        "EOS_NLL_increased_count": 3,
+        "EOS_NLL_decreased_count": 6
+      }
+    },
+    "new_failure5": {
+      "cases": [
+        "D2N004",
+        "D2N063",
+        "D2N071",
+        "D2N077",
+        "D2N080"
+      ],
+      "models": {
+        "Base": {
+          "reference_EOS_count": 0,
+          "denominator": 5,
+          "EOS_NLL_mean": 10.161667378622388,
+          "body_tokens": 3598,
+          "body_NLL_token_weighted": 1.8664421532385347,
+          "body_NLL_case_mean": 1.8602718743874709
+        },
+        "E2-201": {
+          "reference_EOS_count": 4,
+          "denominator": 5,
+          "EOS_NLL_mean": 0.612479693929781,
+          "body_tokens": 3598,
+          "body_NLL_token_weighted": 0.813071969155983,
+          "body_NLL_case_mean": 0.7956833855426315
+        },
+        "E3-201": {
+          "reference_EOS_count": 4,
+          "denominator": 5,
+          "EOS_NLL_mean": 0.4146602005549752,
+          "body_tokens": 3598,
+          "body_NLL_token_weighted": 0.8795515058260038,
+          "body_NLL_case_mean": 0.8643452160336514
+        }
+      },
+      "paired_E3_minus_E2": {
+        "body_case_mean_delta": 0.06866183049101993,
+        "body_case_median_delta": 0.012394467358400885,
+        "body_increased_count": 4,
+        "body_decreased_count": 1,
+        "EOS_NLL_mean_delta": -0.1978194933748057,
+        "EOS_NLL_increased_count": 1,
+        "EOS_NLL_decreased_count": 4
+      }
+    },
+    "other7": {
+      "cases": [
+        "D2N021",
+        "D2N082",
+        "D2N086",
+        "D2N073",
+        "D2N075",
+        "D2N068",
+        "D2N087"
+      ],
+      "models": {
+        "Base": {
+          "reference_EOS_count": 1,
+          "denominator": 7,
+          "EOS_NLL_mean": 5.907430333196172,
+          "body_tokens": 5165,
+          "body_NLL_token_weighted": 1.9072679753941342,
+          "body_NLL_case_mean": 1.9357204616787014
+        },
+        "E2-201": {
+          "reference_EOS_count": 6,
+          "denominator": 7,
+          "EOS_NLL_mean": 0.3386265808684656,
+          "body_tokens": 5165,
+          "body_NLL_token_weighted": 1.000114680062211,
+          "body_NLL_case_mean": 1.0226312326556737
+        },
+        "E3-201": {
+          "reference_EOS_count": 7,
+          "denominator": 7,
+          "EOS_NLL_mean": 0.3218330695121528,
+          "body_tokens": 5165,
+          "body_NLL_token_weighted": 1.0260912742672792,
+          "body_NLL_case_mean": 1.0433732310747867
+        }
+      },
+      "paired_E3_minus_E2": {
+        "body_case_mean_delta": 0.02074199841911306,
+        "body_case_median_delta": 0.0026677831505343974,
+        "body_increased_count": 4,
+        "body_decreased_count": 3,
+        "EOS_NLL_mean_delta": -0.016793511356312813,
+        "EOS_NLL_increased_count": 2,
+        "EOS_NLL_decreased_count": 5
+      }
+    }
+  }
+}

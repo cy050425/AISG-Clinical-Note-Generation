@@ -1,0 +1,121 @@
+{
+  "timestamp": "2026-11-12T04:28:47.922554-05:00",
+  "completed_iterations": 201,
+  "first_training_loss": 2.02374005317688,
+  "last_training_loss": 1.0283764600753784,
+  "epoch_statistics": [
+    {
+      "epoch": 1,
+      "start_iteration": 1,
+      "end_iteration": 67,
+      "mean_batch_training_loss": 1.175940172885781,
+      "median_batch_training_loss": 1.1301575899124146,
+      "min_batch_training_loss": 0.7364335656166077,
+      "max_batch_training_loss": 2.2644667625427246,
+      "saved_checkpoint_validation_loss": 0.9961627721786499
+    },
+    {
+      "epoch": 2,
+      "start_iteration": 68,
+      "end_iteration": 134,
+      "mean_batch_training_loss": 0.8151845184724722,
+      "median_batch_training_loss": 0.7837764024734497,
+      "min_batch_training_loss": 0.5652580261230469,
+      "max_batch_training_loss": 1.535519003868103,
+      "saved_checkpoint_validation_loss": 0.9469187259674072
+    },
+    {
+      "epoch": 3,
+      "start_iteration": 135,
+      "end_iteration": 201,
+      "mean_batch_training_loss": 0.6389553836032525,
+      "median_batch_training_loss": 0.6129462718963623,
+      "min_batch_training_loss": 0.2992030680179596,
+      "max_batch_training_loss": 1.246031641960144,
+      "saved_checkpoint_validation_loss": 0.9675449728965759
+    }
+  ],
+  "online_validation": [
+    {
+      "timestamp": "2026-11-12T03:12:32.038182-05:00",
+      "kind": "validation_online",
+      "completed_updates": 0,
+      "iteration": 0,
+      "val_loss": 2.0270886421203613,
+      "val_time": 160.71247412497178
+    },
+    {
+      "timestamp": "2026-11-12T03:34:24.315582-05:00",
+      "kind": "validation_online",
+      "completed_updates": 66,
+      "iteration": 66,
+      "val_loss": 0.9977952241897583,
+      "val_time": 160.96628591697663
+    },
+    {
+      "timestamp": "2026-11-12T03:56:07.653037-05:00",
+      "kind": "validation_online",
+      "completed_updates": 133,
+      "iteration": 133,
+      "val_loss": 0.9473677277565002,
+      "val_time": 160.08624054200482
+    },
+    {
+      "timestamp": "2026-11-12T04:17:33.458055-05:00",
+      "kind": "validation_online",
+      "completed_updates": 200,
+      "iteration": 200,
+      "val_loss": 0.9700459837913513,
+      "val_time": 155.39496525004506
+    }
+  ],
+  "saved_checkpoint_validation": [
+    {
+      "completed_updates": 0,
+      "epoch": 0.0,
+      "validation_examples": 20,
+      "validation_loss": 2.0270886421203613,
+      "checkpoint_sha256": null,
+      "adapter_path": null
+    },
+    {
+      "completed_updates": 67,
+      "epoch": 1.0,
+      "validation_examples": 20,
+      "validation_loss": 0.9961627721786499,
+      "checkpoint_sha256": "f5bb9eeb84d35b4532cf374ecc43f2a1133d2e98c914d24d853d9eb5d6307ac1",
+      "adapter_path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/step_0000067"
+    },
+    {
+      "completed_updates": 134,
+      "epoch": 2.0,
+      "validation_examples": 20,
+      "validation_loss": 0.9469187259674072,
+      "checkpoint_sha256": "1df2afa476d57ec7a5ea10605fcc63a5cdfdaa4b054be4717371f4f78442fb10",
+      "adapter_path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/step_0000134"
+    },
+    {
+      "completed_updates": 201,
+      "epoch": 3.0,
+      "validation_examples": 20,
+      "validation_loss": 0.9675449728965759,
+      "checkpoint_sha256": "202c2d32c99669da2ae4e355bb3ecd806ad0fee011880cb348c020683ecc8216",
+      "adapter_path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/step_0000201"
+    }
+  ],
+  "selected_step": 134,
+  "selected_validation_loss": 0.9469187259674072,
+  "base_validation_loss": 2.0270886421203613,
+  "absolute_loss_reduction": 1.080169916152954,
+  "relative_loss_reduction_percent": 53.286762784240274,
+  "selected_adapter_directory": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/selected_adapter",
+  "selected_adapter_sha256": "1df2afa476d57ec7a5ea10605fcc63a5cdfdaa4b054be4717371f4f78442fb10",
+  "peak_mlx_training_memory_gb": 7.107280002,
+  "all_recorded_losses_finite": true,
+  "protocol_and_input_files_unchanged": true,
+  "test1_accessed": false,
+  "clinical_improvement_established": false,
+  "training_started_at": "2026-11-12T03:09:49.873653-05:00",
+  "training_completed_at": "2026-11-12T04:17:56.718270-05:00",
+  "training_elapsed_seconds": 4086.844617
+}

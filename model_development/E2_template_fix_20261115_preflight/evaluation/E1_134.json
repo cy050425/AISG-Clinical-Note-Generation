@@ -1,0 +1,9 @@
+{
+  "arm": "E1",
+  "step": 134,
+  "loss": 0.964984118938446,
+  "examples": 20,
+  "supervised_tokens": 12419,
+  "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/selected_adapter",
+  "adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384"
+}

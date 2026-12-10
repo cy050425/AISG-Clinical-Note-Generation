@@ -1,0 +1,17 @@
+{
+  "timestamp": "2026-11-12T04:28:13.733943-05:00",
+  "selected": {
+    "completed_updates": 134,
+    "epoch": 2.0,
+    "validation_examples": 20,
+    "validation_loss": 0.9469187259674072,
+    "checkpoint_sha256": "1df2afa476d57ec7a5ea10605fcc63a5cdfdaa4b054be4717371f4f78442fb10",
+    "adapter_path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/step_0000134"
+  },
+  "selected_adapter_path": "./model_development/protocol_v2_20261112/main_runs/lora_20261112_030949_872564/checkpoint_evaluation_20261112_041834_186085/selected_adapter",
+  "rule": "Lowest full-validation loss; choose earliest update among checkpoints within 0.0001 of the minimum",
+  "baseline_validation_loss": 2.0270886421203613,
+  "improvement_over_base": 1.080169916152954,
+  "clinical_improvement_established": false,
+  "test1_accessed": false
+}

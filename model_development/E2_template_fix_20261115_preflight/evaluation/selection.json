@@ -1,0 +1,60 @@
+{
+  "selected": {
+    "arm": "E2",
+    "step": 134,
+    "loss": 0.9393300414085388,
+    "examples": 20,
+    "supervised_tokens": 12419,
+    "adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/step_0000134",
+    "adapter_sha256": "15eeac48b6f922c762e4a7bd3f8e2b31c4377bbae0000940ffff7875642c700c"
+  },
+  "selected_adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/selected_adapter",
+  "rule": "minimum full Validation loss; earliest within0.0001",
+  "scores": [
+    {
+      "arm": "Base",
+      "step": 0,
+      "loss": 1.9412176609039307,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": null,
+      "adapter_sha256": null
+    },
+    {
+      "arm": "E1",
+      "step": 134,
+      "loss": 0.964984118938446,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E1_padding_mask_fix_20261112_121033_287574/evaluation/selected_adapter",
+      "adapter_sha256": "7510f7ce14e422c3fd1829be4004764bcfa3d87c9c29e7b4df8fb60268a6c384"
+    },
+    {
+      "arm": "E2",
+      "step": 67,
+      "loss": 0.9811608195304871,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/step_0000067",
+      "adapter_sha256": "40756b54522d2e32873ad73ea92f9a15037547a1f4977c699d98c993e06a65dd"
+    },
+    {
+      "arm": "E2",
+      "step": 134,
+      "loss": 0.9393300414085388,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/step_0000134",
+      "adapter_sha256": "15eeac48b6f922c762e4a7bd3f8e2b31c4377bbae0000940ffff7875642c700c"
+    },
+    {
+      "arm": "E2",
+      "step": 201,
+      "loss": 0.9639127850532532,
+      "examples": 20,
+      "supervised_tokens": 12419,
+      "adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/step_0000201",
+      "adapter_sha256": "7430ffc0596ba6641681921ac8a8ff196199e3352311e7b3d6328804c9d94408"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "time": "2026-12-08T13:53:05.480972-05:00",
+  "reason": "cross_precision_NLL_absolute_exceeds_frozen_1e-4",
+  "score": {
+    "kind": "saved",
+    "scorer": "E2-201",
+    "case": "D2N004",
+    "split": "train",
+    "source_id": "E2-201__D2N004",
+    "k": 46,
+    "phase": "self",
+    "context_sha256": "741b58729d6a0aed92ed89e532fb4703933b416c0d5459610ddb0d1045558a7a",
+    "target": 13,
+    "native_greedy": 13,
+    "raw_greedy": 13,
+    "native_top_ties": 2,
+    "raw_top_ties": 2,
+    "target_rank": 1,
+    "raw_FP64_target_NLL": 1.0313627737507964,
+    "native_target_NLL": 1.0,
+    "diagnostic_FP32_target_NLL": 1.031362533569336,
+    "raw_FP64_joint_EOS_NLL": 19.715290664696774,
+    "native_joint_EOS_NLL": 19.746399924917775,
+    "diagnostic_FP32_joint_EOS_NLL": 19.715290424515313,
+    "raw_FP64_EOS_probability": 2.740047270475818e-09,
+    "raw_FP64_entropy": 1.1513145809293586,
+    "EOS_ranks": {
+      "151643": 74668,
+      "151645": 5167
+    },
+    "dtype": "mlx.core.bfloat16",
+    "vocab_size": 151936,
+    "native_greedy_EOS": false,
+    "matches_target": true,
+    "cross_precision_errors": {
+      "native_target_NLL": 0.031362773750796435,
+      "native_joint_EOS_NLL": 0.031109260221001023,
+      "diagnostic_FP32_target_NLL": 2.4018146049797906e-07,
+      "diagnostic_FP32_joint_EOS_NLL": 2.4018146049797906e-07
+    },
+    "max_cross_precision_NLL_error": 0.031362773750796435,
+    "numerical_pass": false,
+    "raw_file": "raw_logits/saved_E2-201_741b58729d6a0aed92ed89e532fb4703933b416c0d5459610ddb0d1045558a7a.npz",
+    "raw_sha256": "c12633ced11bb150acadbdd38772bcee542af62993ebca98ba1b592f3a50a12d"
+  },
+  "threshold": 0.0001,
+  "counters": {
+    "model_loads": 1,
+    "forward_calls": 52,
+    "prompt_tokens": 2150,
+    "forced_tokens": 46,
+    "saved_endpoint_vectors": 1,
+    "reference_endpoint_vectors": 0,
+    "body_token_scores": 0,
+    "trajectories_started": 1,
+    "trajectories_completed": 0
+  }
+}

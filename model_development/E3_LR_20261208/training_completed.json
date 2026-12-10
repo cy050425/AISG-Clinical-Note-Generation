@@ -1,0 +1,20 @@
+{
+  "updates": 201,
+  "checkpoints": {
+    "67": {
+      "path": "./model_development/E3_LR_20261208/adapters/0000067_adapters.safetensors",
+      "sha256": "4345f85c2892686751830b32efd7cd94c6550795753b998321df1395127bc89a"
+    },
+    "134": {
+      "path": "./model_development/E3_LR_20261208/adapters/0000134_adapters.safetensors",
+      "sha256": "3fa9b462d542f78db5045cb987461ef225de152b9bea154af96372f67ac6e85e"
+    },
+    "201": {
+      "path": "./model_development/E3_LR_20261208/adapters/0000201_adapters.safetensors",
+      "sha256": "a9c741facfa8638c09eb8fdbd0352d989d86ebd2131802bd0c555359e540e06c"
+    }
+  },
+  "adapter_config_sha256": "65c8204d9546b3d7f09feb4c4a4d48909f38fb37946639bfe9165656033d8960",
+  "training_order_sha256": "56c22c73770cf0ad2d8d57546d2fba2621d536c6244fb2022a89322e496f0e84",
+  "test1_used": false
+}

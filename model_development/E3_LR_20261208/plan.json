@@ -1,0 +1,282 @@
+{
+  "experiment_id": "E3_LR_20261208",
+  "status": "frozen_before_execution",
+  "created_at": "2026-12-08T04:54:35.028997-05:00",
+  "scope": {
+    "allowed_data": [
+      "train.jsonl",
+      "valid.jsonl"
+    ],
+    "Test1_allowed": false,
+    "existing_files_must_remain_unchanged": true,
+    "no_package_or_cached_model_edits": true,
+    "max_training_runs": 1,
+    "max_training_updates": 201,
+    "max_new_generation_attempts": 46,
+    "max_new_generated_tokens": 188416,
+    "clinical_scoring": false
+  },
+  "question": "Does halving the learning rate from 1e-5 to 5e-6 improve technical generation stability with E2 template/loss/order fixed?",
+  "baseline": {
+    "experiment": "E2_template_fix",
+    "step": 134,
+    "adapter_path": "./model_development/E2_template_fix_20261115_preflight/evaluation/selected_adapter",
+    "adapter_sha256": "15eeac48b6f922c762e4a7bd3f8e2b31c4377bbae0000940ffff7875642c700c",
+    "retrain": false,
+    "reselect": false
+  },
+  "intervention": {
+    "template_source": "./model_development/pipeline_audit_20261112_112506_296189/official_tokenizer_config_reference_only.json",
+    "reference_revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "source_file_sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+    "template_sha256": "64f85b198065d0fba2a81f37e10ed68161ce2c19a754c7100e67e0ca2ee9c326",
+    "method": "Only learning_rate changes relative to E2; identical process-local no-empty-think template and corrected loss.",
+    "observed_rendering_delta_all87": "Only the inserted empty think block is removed; four supervised tokens per example. Inference token IDs identical for all 87.",
+    "loss": "Identical E1 corrected_loss.py exclusive upper bound",
+    "loss_source_sha256": "899dbea26fb0da5f1fbcda54d1602ef3d0b4c385bcb9fcde3761f299a3aeafd7",
+    "start_from": "Original pinned Base with fresh LoRA, no adapter resume.",
+    "CacheDataset_itemlen": "Leave unchanged; preserve sample order/RNG consumption; length-sorting fix is separate.",
+    "learning_rate": {
+      "from": 1e-05,
+      "to": 5e-06
+    }
+  },
+  "training": {
+    "batch_size": 1,
+    "fine_tune_type": "lora",
+    "grad_accumulation_steps": 1,
+    "grad_checkpoint": true,
+    "iters": 201,
+    "learning_rate": 5e-06,
+    "lora_parameters": {
+      "rank": 8,
+      "dropout": 0.0,
+      "scale": 20.0
+    },
+    "lr_schedule": null,
+    "mask_prompt": true,
+    "max_seq_length": 6144,
+    "model": "artifacts/models/50d427756c6b1b2fe0c0a10f67fbda1fc8e82c1b",
+    "num_layers": 16,
+    "optimizer": "adam",
+    "optimizer_config": {
+      "adam": {},
+      "adamw": {},
+      "muon": {},
+      "sgd": {},
+      "adafactor": {}
+    },
+    "resume_adapter_file": null,
+    "save_every": 67,
+    "seed": 0,
+    "steps_per_eval": 67,
+    "steps_per_report": 1,
+    "trust_remote_code": false,
+    "val_batches": -1
+  },
+  "preflight_required_before_training": [
+    "Recheck all source hashes and exact dependency versions; create a unique empty run directory; no existing output overwrite.",
+    "Explicitly load only Train 67 and Validation 20; do not use generic directory loaders that may read a test split.",
+    "Verify actual MLX tokenizer wrapper uses the override in dataset construction, training, saved-checkpoint evaluation, and reload; helper loads must not restore the old template.",
+    "Recheck all87 prefix/token/length assertions using actual runner; all examples have supervised targets and no truncation.",
+    "Run synthetic mixed-length/32-boundary mask and gradient checks: prompt/pad excluded, first assistant token and EOS included, pad gradient zero.",
+    "Compare planned per-update example order to preserved E1 schedule; hold RNG consumption and LoRA initialization policy fixed. Record the actual order without altering RNG.",
+    "Instrument finite losses/gradients, optimizer update count, gradient norm, checkpoint parameter changes without changing math; record installed-source and runner hashes.",
+    "Assert exact EOS set, no penalties/extra stops, identical prompt token arrays per arm for all23 cases, input+output budget<=16384."
+  ],
+  "checkpoint_evaluation": {
+    "candidate_steps": [
+      67,
+      134,
+      201
+    ],
+    "examples": 20,
+    "serialization": "Same E2 no-empty-think template for all E3 checkpoints.",
+    "loss": "token-weighted cross entropy; same E1 corrected mask for every model",
+    "expected_supervised_tokens": 12419,
+    "historical_E1_tokens": 12499,
+    "historical_E1_loss_not_directly_comparable": true,
+    "evaluate_actual_saved_weights": true,
+    "online_eval_completed_updates": [
+      0,
+      66,
+      133,
+      200
+    ],
+    "selection_rule": "Minimum full Validation loss; earliest saved E3 checkpoint within absolute 0.0001 of minimum.",
+    "tie_threshold_not_significance_test": true
+  },
+  "generation": {
+    "case_manifest": "./model_development/E3_LR_20261208/case_manifest.json",
+    "cases_per_arm": 23,
+    "primary_arms": [
+      "E2_fixed134_reused",
+      "E3_fixed134"
+    ],
+    "secondary_arm": "If selected E3 step differs from134, generate E3_selected on the same23 as a secondary comparison; no reselection.",
+    "generation_parameters": {
+      "temperature": 0.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.0,
+      "seed_per_encounter": 0,
+      "max_output_tokens": 4096,
+      "prefill_step_size": 512,
+      "max_kv_size": null,
+      "kv_bits": null,
+      "repetition_penalty": null,
+      "presence_penalty": 0.0,
+      "frequency_penalty": 0.0,
+      "extra_stop_strings": [],
+      "eos_token_ids": [
+        151643,
+        151645
+      ],
+      "eos_token_names": {
+        "151643": "<|endoftext|>",
+        "151645": "<|im_end|>"
+      }
+    },
+    "operational_context_budget": 16384,
+    "truncate_input": false,
+    "prompt_rule": "Byte-identical v2 user instruction plus unchanged dialogue; no reference in prompt.",
+    "template": "Identical E2 no-empty-think inference template.",
+    "first_attempts": "All planned independent4096-token attempts; preserve length-limited failures and continue.",
+    "retry_rule": "No retries, no8192 attempts, no decoding changes.",
+    "raw_output": "Save raw text, generated IDs including terminal EOS, finish reason, elapsed time, hashes; no tag stripping."
+  },
+  "metrics": {
+    "primary": [
+      "unexpected-tag case count and per-case literal count",
+      "EOS completion count and rate at4096; length and empty-output counts",
+      "per-case and median rep4; paired differences"
+    ],
+    "secondary": [
+      "output token count including EOS",
+      "unique token ratio excluding EOS",
+      "normalized duplicate sentence/paragraph diagnostics with tag/header caveats",
+      "terminal token ID and context compliance"
+    ],
+    "rep4": "1 - distinct contiguous token four-grams / total contiguous token four-grams, excluding EOS; short-output and empty-output flags reported separately.",
+    "unexpected_tags": [
+      "<tool_call>",
+      "</tool_call>",
+      "<think>",
+      "</think>"
+    ],
+    "grouping": [
+      "all20 Validation (main development group)",
+      "three Train cases separately",
+      "six E1 anchors separately; three Validation anchors already belong to the20, not extra observations"
+    ],
+    "limitations": "Lexical repetition is not clinical error; short/empty outputs cannot be treated as good notes because repetition is low."
+  },
+  "decision_rule": {
+    "checkpoint_selection": "Validation-loss rule only; no generation-based reselection.",
+    "technical_readiness_gate": "All23 nonempty EOS-terminated, no under4-token outputs, zero unexpected tags, Validation20 median rep4 <= E1-134. These are technical gates, not clinical efficacy.",
+    "failure": "Preserve all outputs, report mixed/negative result, no silent protocol change, no automatic Test1 run.",
+    "primary_causal_comparison": "E3-134 versus E2-134, seed0, historical same-code/seed/order baseline. Not a multi-seed causal estimate.",
+    "seeds": "Seed0 only for this bounded experiment. Multiple paired seeds deferred to a separately planned robustness experiment; no population-level or interaction claim."
+  },
+  "not_in_this_task": [
+    "Test1 access",
+    "clinical scoring",
+    "extra training seeds",
+    "LR sweeps",
+    "decoding changes",
+    "replacement of historical primary model",
+    "new human ratings"
+  ],
+  "authorization": {
+    "date": "2026-12-08",
+    "user_request": "E3 개발도 하는게 어때. 너가 할 수 있는거 아니야?",
+    "scope": "Develop and execute one bounded E3 training run and prescribed technical evaluation; no further approval required for these steps."
+  },
+  "source_plan": "./model_development/E2_diagnosis_and_E3_plan_20261121/next_experiment_plan.json",
+  "E3_prespecified_stage": {
+    "id": "E3-LR",
+    "type": "Conditional single-factor training plan; not started",
+    "run_only_if": [
+      "D3 finds no implementation defect",
+      "No already-saved checkpoint meets engineering gates",
+      "D3 yields evidence consistent with harmful adaptation or weakened termination; otherwise refine diagnosis before spending a training run"
+    ],
+    "change": {
+      "learning_rate": {
+        "from": 1e-05,
+        "to": 5e-06
+      }
+    },
+    "held_fixed": [
+      "Fresh pinned Base, no adapter resume",
+      "E2 no-empty-think template and corrected loss",
+      "Train67 and actual201-row order",
+      "seed0",
+      "rank8 scale20 dropout0 last16 layers",
+      "Adam batch1 accumulation1",
+      "max_seq_length6144 gradient_checkpointing",
+      "201updates and checkpoints67/134/201",
+      "Unchanged per-attempt prompt/greedy/EOS/cache settings; explicitly use new no-retry operational policy"
+    ],
+    "new_preflight": [
+      "Initial LoRA tensor fingerprints, actual sample schedule and RNG state fingerprints",
+      "Corrected mask/EOS assertions on87 examples",
+      "Actual Qwen single-batch instrumented/uninstrumented update parity in disposable in-memory models before interpreting small numerical changes; never touch preserved adapters",
+      "No cache/package edits"
+    ],
+    "training_budget_updates": 201,
+    "max_training_runs": 1,
+    "evaluation": "Score all3 saved checkpoints on same Validation20; choose earliest within absolute0.0001 of minimum loss before generation.",
+    "generation": "Primary fixed134 vs existing E2-134,23cases. If newly selected step differs from134, evaluate23 additional cases as secondary; do not reselect based on generated outcomes.",
+    "max_new_generation_attempts": 46,
+    "max_new_generated_tokens": 188416,
+    "learning_rate_interpretation": "Halving is a bounded hypothesis test, not an established fix or optimal LR.",
+    "further_sweeps": false,
+    "generation_budget": 4096,
+    "generation_retries": 0,
+    "generation_operational_policy": "After each independent first attempt, record length as failure and continue planned independent attempts; no8192 retry, same common hard stops as D3-B.",
+    "historical_baseline_reuse": "Reuse E2-134 only after common hash/prompt/adapter/decoding verification; no claim to resume the old halted generation run."
+  },
+  "outputs_on_execution": [
+    "preflight and source manifest",
+    "actual step-to-example schedule and training metrics",
+    "67/134/201 checkpoint hashes",
+    "common-template validation scores and selection",
+    "raw generation attempts and paired metrics",
+    "technical report and limitations",
+    "new experiment-local development log; original cumulative log unchanged unless separately authorized"
+  ],
+  "protocol_amendments": [
+    {
+      "date": "2026-12-08",
+      "change": "Activate the conditional E3-LR stage under the user's explicit request.",
+      "reason": "D3 diagnostics completed; test LR as a bounded hypothesis, not an established cause."
+    },
+    {
+      "date": "2026-12-08",
+      "change": "Clarify prerequisite 'No already-saved checkpoint meets gates' as 'No saved adapted checkpoint meets gates'.",
+      "reason": "Base passed the engineering gates; adapted checkpoints did not. Base remains a viable reference and is not claimed to fail."
+    },
+    {
+      "date": "2026-12-08",
+      "change": "Preserve prior E2 stop/retry records; use already planned E3 no-retry policy.",
+      "reason": "Each length-limited output is a failure; independent remaining cases can continue."
+    }
+  ],
+  "initialization_limitation": "E2 saved no initial tensor/RNG fingerprints. Historical equivalence is limited to code, seed, initialization policy, environment and actual order. E3 records its own exact fingerprints and actual Qwen one-update parity.",
+  "data_interpretation": "Validation20 is reused development data. Existing exposed Validation and Test1 are not new independent test sets. No clinical safety or efficacy claim.",
+  "engineering_gates": {
+    "nonempty_EOS_at4096": "23/23",
+    "unexpected_tags": 0,
+    "validation_rep4_median": "<= contemporaneous or exactly reusable E1-13414.954229797979796 percent",
+    "short_output_flag": "Any empty/EOS-only/<4-token result is failure; large length collapse needs content inspection before adoption.",
+    "report_additionally": [
+      "new failures vs recovered cases",
+      "paired mean and median repetition delta",
+      "catastrophic periodic tails",
+      "output length distributions"
+    ],
+    "clinical_safety_claim": false,
+    "statistical_significance_claim": false
+  }
+}

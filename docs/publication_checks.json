@@ -1,0 +1,37 @@
+{
+  "status": "passed",
+  "files": 175,
+  "copied_artifacts": 155,
+  "python": 60,
+  "json": 54,
+  "jsonl": 4,
+  "notebooks": 1,
+  "local_links": 69,
+  "model_loads": 0,
+  "training_updates": 0,
+  "generation_attempts": 0,
+  "extra_checks": {
+    "human_evaluation_workbook_hashes_match_unfilled_audit": true,
+    "notebook_code_cells_syntax_passed": 23,
+    "synthetic_preprocessing_original_and_v2": "passed; 67/20 nonclinical fixtures; no research data rewritten",
+    "research_model_execution": "not performed",
+    "copied_sources_still_match_original_hashes": true
+  },
+  "preservation": {
+    "checked_files": 4180,
+    "checked_bytes": 1867946057,
+    "changed": 0,
+    "missing": 0,
+    "method": "SHA-256 and size compared before/after publication work; source files read only; no timestamp restoration",
+    "exclusions_from_fingerprint_scan": [
+      ".DS_Store",
+      "symlinks and symlink targets",
+      ".git",
+      "node_modules",
+      "__pycache__",
+      ".venv"
+    ],
+    "new_training": false,
+    "new_generation": false
+  }
+}

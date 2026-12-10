@@ -1,0 +1,9 @@
+{
+  "arm": "E3",
+  "step": 67,
+  "loss": 1.0422883033752441,
+  "examples": 20,
+  "supervised_tokens": 12419,
+  "adapter_path": "./model_development/E3_LR_20261208/evaluation/step_0000067",
+  "adapter_sha256": "4345f85c2892686751830b32efd7cd94c6550795753b998321df1395127bc89a"
+}

@@ -1,0 +1,21 @@
+check,n_affected,detail
+patient_gender: trailing whitespace removed,22,e.g. 'female ' -> 'female'
+patient_gender: missing,3,kept as 'unknown'
+patient_age: stored as mixed types (float/str),51,coerced to numeric
+patient_age: infant ages in months converted to years,2,"22-month, 9-month"
+patient_age: missing,22,left as NaN (excluded from age statistics)
+patient_firstname: leading/trailing whitespace,1,stripped
+patient_firstname: missing,14,not used in analysis
+patient_familyname: leading/trailing whitespace,0,stripped
+patient_familyname: missing,31,not used in analysis
+doctor_name: leading/trailing whitespace,0,stripped
+doctor_name: missing,111,not used in analysis
+2nd_complaints: missing,44,treated as zero secondary complaints
+complaint typo/variant fixes applied,2,type two diabetes->type 2 diabetes; artrial fibrillation->atrial fibrillation; a-fib->atrial fibrillation
+note section headers: variants normalised,78,PHYSICAL EXAMINATION->PHYSICAL EXAM; EXAM->PHYSICAL EXAM; VITALS REVIEWED->VITALS; REVIEW OF SYMPTOMS->REVIEW OF SYSTEMS; CURRENT MEDICATIONS->MEDICATIONS; PAST HISTORY->MEDICAL HISTORY; IMPRESSION->ASSESSMENT
+uppercase lines not recognised as section headers,2,"EKG, HIV"
+encounters loaded (Train+Validation+Test1),127,"{'Test1': 40, 'Train': 67, 'Validation': 20}"
+duplicate encounter_id across splits,0,
+exact duplicate dialogues,0,
+empty dialogue or note,0,
+dialogues without [doctor]/[patient] turn tags,0,
